@@ -148,217 +148,93 @@ function formatIDR(amount) {
 // ============================================================================
 
 function renderHomeView() {
-  document.title = `ARRA DIGITAL | Solusi Digital Cerdas & Tools AI Indonesia`;
+  document.title = `ARRA DIGITAL | Website UMKM mulai Rp199 ribu`;
   const app = document.getElementById('app-main');
-
-  const featured = STATE.products.slice(0, 3);
-  const featuredHtml = featured.map(renderProductCardHtml).join('');
-
+  const wa = 'https://wa.me/6281317028494?text=Halo%20Arra%20Digital%2C%20saya%20mau%20dibuatkan%20contoh%20gratis%20untuk%20usaha%20saya.';
   app.innerHTML = `
-    <section class="section hero">
-      <div class="hero-ambient-glow"></div>
-      <div class="container hero-content animate-fade-in" style="position: relative; z-index: 1;">
-        <div class="hero-badge animate-float">
-          <span class="badge-pill badge-blue">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
-            Solusi Digital Cerdas Indonesia
-          </span>
-        </div>
-        <h1>Kembangkan Bisnismu dengan <span class="gradient-text gradient-text-animated">Kekuatan AI.</span></h1>
-        <p class="hero-subtitle">
-          Temukan produk digital, tools AI, website, dan solusi otomatisasi yang membantu pekerjaan menjadi lebih praktis.
-        </p>
-        <div class="hero-cta-group">
-          <a href="/produk" data-route="/produk" class="btn btn-primary btn-lg">
-            Jelajahi Produk
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="/kontak" data-route="/kontak" class="btn btn-secondary btn-lg">
-            Konsultasi Gratis
-          </a>
-        </div>
-        <div class="hero-trust-bar">
-          <div class="trust-item">
-            <span class="trust-icon">✓</span> 100% Produk Legal &amp; Teruji
-          </div>
-          <div class="trust-item">
-            <span class="trust-icon">✓</span> Panduan Lengkap Bahasa Indonesia
-          </div>
-          <div class="trust-item">
-            <span class="trust-icon">✓</span> Verifikasi &amp; Konsultasi WhatsApp Cepat
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Produk Digital Unggulan</h2>
-          <p>Koleksi template prompt AI, spreadsheet bisnis, dan aset digital siap pakai untuk mendongkrak omzet.</p>
-        </div>
-        <div class="grid-3">
-          ${featuredHtml || '<p class="text-center text-muted">Memuat produk...</p>'}
-        </div>
-        <div style="text-align: center; margin-top: 40px;">
-          <a href="/produk" data-route="/produk" class="btn btn-secondary">
-            Lihat Semua Produk Digital (${STATE.products.length}) &rarr;
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-secondary">
-      <div class="container">
-        <div class="section-header">
-          <h2>Layanan Solusi Digital Terpadu</h2>
-          <p>Membantu pelaku usaha dan kreator beralih ke cara kerja modern tanpa kerumitan teknis.</p>
-        </div>
-        <div class="grid-4">
-          <article class="card service-card">
-            <div class="service-icon-box">⚡</div>
-            <h3>AI &amp; Konten Affiliate</h3>
-            <p>Formula prompt AI, hook penahan scroll video FYP, dan generator skrip untuk mempermudah penjualan produk affiliate.</p>
-            <div style="margin-top: 16px;">
-              <a href="/tools" data-route="/tools" class="text-blue" style="font-weight: 600; font-size: 0.9rem;">Coba Tools AI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="card service-card">
-            <div class="service-icon-box">🌐</div>
-            <h3>Jasa Pembuatan Website</h3>
-            <p>Landing page berkonversi tinggi dan company profile modern. Cepat dimuat, ramah mobile, dan hemat biaya hosting.</p>
-            <div style="margin-top: 16px;">
-              <a href="/website" data-route="/website" class="text-blue" style="font-weight: 600; font-size: 0.9rem;">Lihat Paket Web &rarr;</a>
-            </div>
-          </article>
-
-          <article class="card service-card">
-            <div class="service-icon-box">⚙️</div>
-            <h3>Otomasi Google Apps Script</h3>
-            <p>Digitalisasi alur spreadsheet, rekap transaksi otomatis, pembuatan PDF nota, dan bot notifikasi WhatsApp tanpa biaya server.</p>
-            <div style="margin-top: 16px;">
-              <a href="/automation" data-route="/automation" class="text-blue" style="font-weight: 600; font-size: 0.9rem;">Eksplorasi Otomasi &rarr;</a>
-            </div>
-          </article>
-
-          <article class="card service-card">
-            <div class="service-icon-box">📑</div>
-            <h3>Template &amp; Asset Pack</h3>
-            <p>Spreadsheet operasional, template sales tracker, dan materi panduan praktis siap pakai langsung ke akun Google Anda.</p>
-            <div style="margin-top: 16px;">
-              <a href="/produk" data-route="/produk" class="text-blue" style="font-weight: 600; font-size: 0.9rem;">Buka Katalog &rarr;</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Mengapa Memilih Arra Digital?</h2>
-          <p>Prinsip kerja kami didasari pada kejujuran, kepraktisan, dan efisiensi biaya nyata bagi bisnis Anda.</p>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <h3 style="margin-bottom: 12px; font-size: 1.2rem;">🎯 Hasil Nyata &amp; Konversi</h3>
-            <p class="text-secondary">Kami fokus pada solusi yang langsung berdampak pada produktivitas dan alur penjualan Anda, bukan sekadar tampilan rumit yang sulit dioperasikan.</p>
-          </div>
-          <div class="card">
-            <h3 style="margin-bottom: 12px; font-size: 1.2rem;">💰 Tanpa Biaya Bulanan Berat</h3>
-            <p class="text-secondary">Kami memprioritaskan arsitektur hemat biaya seperti hosting statis gratis (Cloudflare/GitHub) dan Google Workspace gratis agar Anda bebas biaya langganan software mahal.</p>
-          </div>
-          <div class="card">
-            <h3 style="margin-bottom: 12px; font-size: 1.2rem;">🤝 Pendampingan Bahasa Indonesia</h3>
-            <p class="text-secondary">Setiap produk dan layanan dilengkapi panduan langkah demi langkah berbahasa Indonesia yang mudah dimengerti, plus dukungan konsultasi ramah.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-secondary">
-      <div class="container">
-        <div class="section-header">
-          <h2>Pusat Edukasi &amp; Tutorial</h2>
-          <p>Tingkatkan wawasan seputar pemanfaatan AI, website konversi, dan otomatisasi bisnis sehari-hari.</p>
-        </div>
-        <div class="grid-3">
-          ${STATE.articles.map(a => `
-            <article class="card">
-              <span class="badge-pill badge-purple" style="margin-bottom: 12px;">${a.category}</span>
-              <h3 style="font-size: 1.15rem; margin-bottom: 10px;">${a.title}</h3>
-              <p class="text-secondary" style="font-size: 0.9rem; margin-bottom: 16px;">${a.excerpt}...</p>
-              <a href="/tutorial/${a.slug}" data-route="/tutorial/${a.slug}" class="text-blue" style="font-weight: 600; font-size: 0.88rem;">Baca Selengkapnya &rarr;</a>
-            </article>
-          `).join('')}
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Pertanyaan yang Sering Diajukan</h2>
-          <p>Jawaban transparan seputar alur pemesanan, produk sampel, dan pengerjaan jasa.</p>
-        </div>
-        <div class="faq-list">
-          <div class="faq-item">
-            <div class="faq-summary" onclick="toggleFaq(this)">
-              <span>Bagaimana cara membeli dan mendapatkan produk digital?</span>
-              <span>+</span>
-            </div>
-            <div class="faq-content">
-              Cukup pilih produk, isi formulir pemesanan singkat, dan klik tombol WhatsApp. Anda akan menerima ID pesanan unik resmi (misal ARRA-20261014-XXXX). Tim kami akan mengonfirmasi pembayaran dan mengirimkan akses tautan produk langsung ke kontak Anda.
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <div class="faq-summary" onclick="toggleFaq(this)">
-              <span>Apakah produk yang berlabel "Sampel Demo" bisa dicoba?</span>
-              <span>+</span>
-            </div>
-            <div class="faq-content">
-              Label "Sampel Demo" menandakan produk awal yang disediakan sebagai percontohan spesifikasi dan alur pemesanan teruji. Anda dapat memesan untuk memverifikasi proses serah terima atau berkonsultasi untuk kustomisasi materi sesuai kebutuhan unik Anda.
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <div class="faq-summary" onclick="toggleFaq(this)">
-              <span>Berapa lama pengerjaan jasa website atau otomatisasi?</span>
-              <span>+</span>
-            </div>
-            <div class="faq-content">
-              Untuk landing page cepat rata-rata selesai dalam 5–7 hari kerja setelah materi diterima lengkap. Layanan otomasi Google Apps Script disesuaikan dengan alur kerja, umumnya berkisar 3–10 hari kerja.
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <div class="faq-summary" onclick="toggleFaq(this)">
-              <span>Apakah saya membutuhkan keahlian koding untuk memakai template?</span>
-              <span>+</span>
-            </div>
-            <div class="faq-content">
-              Sama sekali tidak. Semua template dan prompt pack dirancang untuk pengguna umum dengan panduan salin-tempel serta petunjuk video/dokumen dalam Bahasa Indonesia.
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-secondary" style="text-align: center;">
-      <div class="container" style="max-width: 680px;">
-        <h2 style="font-size: 2.2rem; margin-bottom: 16px;">Siap Mengembangkan Bisnis Anda?</h2>
-        <p class="text-secondary" style="margin-bottom: 30px;">
-          Diskusikan rencana digitalisasi Anda bersama Arra Digital. Kami siap memberikan masukan gratis dan solusi yang tepat sasaran.
-        </p>
-        <div style="display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;">
-          <a href="/produk" data-route="/produk" class="btn btn-primary btn-lg">Pilih Produk Digital</a>
-          <a href="/kontak" data-route="/kontak" class="btn btn-secondary btn-lg">Hubungi via WhatsApp</a>
-        </div>
-      </div>
-    </section>
-  `;
+  <style>
+    .ad-hero{position:relative;margin:22px 3vw 0;border-radius:28px;overflow:hidden;min-height:560px;background:linear-gradient(100deg,rgba(10,16,30,.88) 30%,rgba(10,16,30,.45)),url('/assets/project-dashboard.png') center/cover;display:flex;align-items:center;padding:64px 6vw}
+    .ad-hero-card{background:rgba(255,255,255,.94);border-radius:24px;padding:42px;max-width:640px;box-shadow:0 30px 70px rgba(0,0,0,.35);color:#1c2430;animation:adUp .8s ease both}
+    .ad-hero h1{font-size:46px;line-height:1.12;color:#1c2430}.ad-hero h1 span{color:#f26522}
+    .ad-hero p{color:#4a5568;line-height:1.65;margin:18px 0 24px;font-size:17px}
+    .ad-btn{display:inline-block;background:#f26522;color:#fff;font-weight:800;padding:15px 28px;border-radius:999px;text-decoration:none;transition:.25s}
+    .ad-btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(242,101,34,.4)}
+    .ad-btn-wa{display:inline-block;background:#25d366;color:#06351a;font-weight:800;padding:15px 28px;border-radius:999px;text-decoration:none;margin-left:10px;transition:.25s}
+    .ad-btn-wa:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(37,211,102,.4)}
+    .ad-strip{display:flex;gap:48px;justify-content:center;align-items:center;padding:34px 6vw;color:#9aa3ad;font-weight:800;font-size:20px;flex-wrap:wrap}
+    .ad-sec{padding:56px 6vw}.ad-sec h2{font-size:40px;text-align:center;color:#1c2430}.ad-sec h2 span{color:#f26522}
+    .ad-sub{text-align:center;color:#667;margin:12px auto 38px;max-width:640px;line-height:1.65}
+    .ad-project{display:grid;grid-template-columns:1fr 1fr;background:#fff;border:2px solid #f6c9a8;border-radius:26px;overflow:hidden;margin-bottom:26px;box-shadow:0 18px 44px rgba(242,101,34,.10);animation:adUp .8s ease both}
+    .ad-project img{width:100%;height:100%;min-height:320px;object-fit:cover;object-position:top;transition:.5s}
+    .ad-project:hover img{transform:scale(1.04)}
+    .ad-project .txt{padding:40px}.ad-project h3{color:#f26522;font-size:28px;margin-bottom:12px}
+    .ad-project p{color:#4a5568;line-height:1.7}
+    .ad-more{display:inline-block;margin-top:20px;background:#f26522;color:#fff;font-weight:700;padding:11px 24px;border-radius:999px;text-decoration:none;transition:.25s}
+    .ad-more:hover{transform:translateY(-2px)}
+    .ad-services{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .ad-svc{background:#fff;border:1px solid #f3e2d3;border-radius:22px;padding:30px;display:flex;gap:18px;transition:.25s}
+    .ad-svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(242,101,34,.14)}
+    .ad-ico{flex:0 0 52px;height:52px;border-radius:50%;background:#f26522;color:#fff;display:grid;place-items:center;font-size:22px;font-weight:800}
+    .ad-svc h3{color:#1c2430}.ad-svc p{color:#667;line-height:1.6;margin-top:6px}
+    .ad-pricing{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .ad-card{background:#fff;border:2px solid #f3e2d3;border-radius:24px;padding:28px;transition:.25s;color:#1c2430}
+    .ad-card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(242,101,34,.16)}
+    .ad-card.hot{border-color:#f26522;box-shadow:0 20px 46px rgba(242,101,34,.18)}
+    .ad-tag{font-size:11px;letter-spacing:2px;font-weight:800;color:#f26522}
+    .ad-price{font-size:32px;font-weight:800;margin:12px 0 2px}.ad-per{color:#889;font-size:13px}
+    .ad-card ul{list-style:none;line-height:2.05;color:#4a5568;margin-top:14px;padding:0}
+    .ad-faq{max-width:820px;margin:auto}.ad-faq details{border-bottom:1px solid #f0d9c6;padding:20px 6px}
+    .ad-faq summary{font-weight:700;cursor:pointer;color:#1c2430}.ad-faq p{color:#667;line-height:1.65;margin-top:10px}
+    @keyframes adUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+    @media(max-width:960px){.ad-project,.ad-services,.ad-pricing{grid-template-columns:1fr}.ad-hero h1{font-size:34px}.ad-hero{padding:36px 22px}.ad-hero-card{padding:28px}}
+  </style>
+  <div class="ad-hero"><div class="ad-hero-card">
+    <h1><span>Arra Digital</span> Siap Mewujudkan Transformasi Digital Usahamu</h1>
+    <p>Kami membangun website berkualitas untuk mendorong pertumbuhan usaha, efisiensi operasional, dan pelanggan yang lebih mudah order. Paket UMKM mulai <b>Rp199 ribu</b>, minta contoh gratis dulu.</p>
+    <a class="ad-btn" href="/website" data-route="/website">Lihat Paket</a>
+    <a class="ad-btn-wa" href="${wa}" target="_blank" rel="noopener">Chat WhatsApp</a>
+  </div></div>
+  <div class="ad-strip"><span>Arra Laundry</span><span>Arsyila Mode</span><span>Kost Hagia Sophia</span><span>UMKM Indonesia</span></div>
+  <section class="ad-sec"><h2>Highlight <span>Project</span></h2>
+    <p class="ad-sub">Pengerjaan nyata yang kami bangun dan dipakai, bukan mockup asal.</p>
+    <div class="ad-project"><img src="/assets/project-laundry.png" alt="Website laundry dua cabang">
+      <div class="txt"><h3>Website Laundry 2 Cabang</h3>
+      <p>Website laundry dengan halaman terpisah per cabang: harga, alamat, jam buka, dan rute Google Maps tidak tercampur. Pelanggan langsung tahu cabang terdekat dan order via WhatsApp.</p>
+      <a class="ad-more" href="${wa}" target="_blank" rel="noopener">Mau Seperti Ini</a></div></div>
+    <div class="ad-project"><img src="/assets/project-kost.png" alt="Landing page kost putri">
+      <div class="txt"><h3>Landing Page Kost Putri</h3>
+      <p>Halaman daftar tunggu pre-opening kost putri: harga kamar AC dan non-AC jelas, fasilitas lengkap, foto ilustrasi jujur, dan CTA survei via WhatsApp.</p>
+      <a class="ad-more" href="${wa}" target="_blank" rel="noopener">Mau Seperti Ini</a></div></div>
+    <div class="ad-project"><img src="/assets/project-dashboard.png" alt="Dashboard web app usaha">
+      <div class="txt"><h3>Dashboard Web App Usaha</h3>
+      <p>Web app dengan dashboard order, omzet, dan pelanggan baru. Usaha terkelola rapi dan terasa naik kelas, tanpa spreadsheet berantakan.</p>
+      <a class="ad-more" href="${wa}" target="_blank" rel="noopener">Mau Seperti Ini</a></div></div>
+  </section>
+  <section class="ad-sec"><h2>Layanan <span>Kami</span></h2><p class="ad-sub"></p>
+    <div class="ad-services">
+      <div class="ad-svc"><div class="ad-ico">◈</div><div><h3>Desain UI/UX Modern</h3><p>Tampilan yang membuat pelanggan percaya dalam 5 detik pertama dan mudah order dari HP.</p></div></div>
+      <div class="ad-svc"><div class="ad-ico">⬢</div><div><h3>Pengembangan Website Profesional</h3><p>Landing page, website bisnis, katalog, sampai web app. Cepat, rapi, dan siap dibagikan ke sosmed.</p></div></div>
+      <div class="ad-svc"><div class="ad-ico">⚙</div><div><h3>Integrasi Sistem &amp; Automasi</h3><p>Tombol WhatsApp, form order, katalog online, dan automasi chat supaya operasional lebih ringan.</p></div></div>
+      <div class="ad-svc"><div class="ad-ico">✚</div><div><h3>Maintenance &amp; Dukungan</h3><p>Website dijaga tetap online dan bisa dikembangkan pelan-pelan mengikuti pertumbuhan usahamu.</p></div></div>
+    </div></section>
+  <section class="ad-sec"><h2>Harga <span>Jelas</span></h2>
+    <p class="ad-sub">Satu tangga harga dari pintu masuk sampai sistem usaha. Angka yang sama di website, sosmed, dan chat.</p>
+    <div class="ad-pricing">
+      <div class="ad-card"><div class="ad-tag">PINTU MASUK</div><h3 style="margin-top:10px">Landing Page UMKM</h3><div class="ad-price">Rp199 ribu</div><div class="ad-per">sekali bayar</div>
+      <ul><li>✓ 1 halaman jualan</li><li>✓ Tombol WhatsApp</li><li>✓ Siap dibagikan ke sosmed</li><li>✓ Contoh gratis dulu</li></ul></div>
+      <div class="ad-card"><div class="ad-tag">PROFIL USAHA</div><h3 style="margin-top:10px">Website Bisnis</h3><div class="ad-price">Rp750 ribu</div><div class="ad-per">sekali bayar</div>
+      <ul><li>✓ Profil usaha lengkap</li><li>✓ Katalog sederhana</li><li>✓ Google Maps &amp; kontak</li><li>✓ Form order WhatsApp</li></ul></div>
+      <div class="ad-card hot"><div class="ad-tag">PALING DICARI</div><h3 style="margin-top:10px">Website Katalog</h3><div class="ad-price">Rp2,5 juta</div><div class="ad-per">sekali bayar</div>
+      <ul><li>✓ Katalog foto + video</li><li>✓ Zoom produk</li><li>✓ Kategori &amp; pencarian</li><li>✓ Order per produk</li></ul></div>
+      <div class="ad-card"><div class="ad-tag">SISTEM USAHA</div><h3 style="margin-top:10px">Web App</h3><div class="ad-price">mulai Rp5 juta</div><div class="ad-per">sesuai kebutuhan</div>
+      <ul><li>✓ Dashboard &amp; laporan</li><li>✓ Order terkelola</li><li>✓ Automasi WhatsApp</li><li>✓ Konsultasi gratis</li></ul></div>
+    </div></section>
+  <section class="ad-sec"><h2>Sering <span>Ditanyakan</span></h2><p class="ad-sub"></p><div class="ad-faq">
+    <details><summary>Berapa lama pengerjaan website?</summary><p>Landing page sederhana bisa cepat setelah materi lengkap. Website katalog dan web app menyesuaikan kebutuhan, dibicarakan di awal supaya jelas.</p></details>
+    <details><summary>Benar mulai Rp199 ribu?</summary><p>Benar, untuk Landing Page UMKM satu halaman. Paket di atasnya untuk kebutuhan lebih besar, semua harga tampil terbuka.</p></details>
+    <details><summary>Bisa minta desain khusus?</summary><p>Bisa. Ceritakan kebutuhan dan contoh gaya yang kamu suka, kami buatkan contohnya dulu sebelum lanjut.</p></details>
+    <details><summary>Setelah jadi, dapat dukungan?</summary><p>Dapat. Website bisa dikembangkan pelan-pelan, dari landing page naik ke katalog dan sistem seiring usaha tumbuh.</p></details>
+  </div></section>`;
 }
 
 function renderCatalogView() {
@@ -1194,29 +1070,29 @@ function renderWebsiteServiceView() {
 
         <div class="grid-3" style="margin-bottom: 60px;">
           <div class="card pricing-card">
-            <h3 style="font-size: 1.3rem;">Paket Starter</h3>
+            <h3 style="font-size: 1.3rem;">Landing Page UMKM</h3>
             <p class="text-muted" style="margin: 8px 0 16px; font-size: 0.9rem;">Cocok untuk UMKM pemula yang ingin segera hadir online.</p>
-            <div style="font-size: 1.8rem; font-weight: 800; margin-bottom: 20px;">Rp 750.000</div>
+            <div style="font-size: 1.8rem; font-weight: 800; margin-bottom: 20px;">Rp199 ribu</div>
             <ul style="margin-bottom: 24px; font-size: 0.92rem; color: var(--text-secondary);">
               <li style="margin-bottom: 8px;">✓ Landing Page 1 Halaman Responsif</li>
               <li style="margin-bottom: 8px;">✓ Tombol Chat WhatsApp Otomatis</li>
               <li style="margin-bottom: 8px;">✓ Integrasi Google Maps &amp; Lokasi</li>
-              <li style="margin-bottom: 8px;">✓ Bebas Biaya Hosting (Cloudflare Pages)</li>
+              <li style="margin-bottom: 8px;">✓ Siap dibagikan ke sosmed, contoh gratis dulu</li>
               <li style="margin-bottom: 8px;">✓ 1x Revisi &amp; Garansi 14 Hari</li>
             </ul>
             <a href="/kontak" data-route="/kontak" class="btn btn-secondary btn-full">Konsultasi Paket</a>
           </div>
 
-          <div class="card pricing-card" style="border-color: var(--accent-blue); background: linear-gradient(180deg, #1A2C4E 0%, #15223C 100%);">
+          <div class="card pricing-card" style="border-color: var(--accent-blue); background: linear-gradient(180deg, #1A2C4E 0%, #15223C 100%); color:#fff;">
             <span class="badge-pill badge-blue" style="margin-bottom: 12px;">Paling Direkomendasikan</span>
-            <h3 style="font-size: 1.3rem;">Paket Bisnis Pro</h3>
-            <p class="text-muted" style="margin: 8px 0 16px; font-size: 0.9rem;">Untuk usaha berkembang yang membutuhkan kredibilitas lengkap.</p>
-            <div style="font-size: 1.8rem; font-weight: 800; margin-bottom: 20px;">Rp 2.500.000</div>
+            <h3 style="font-size: 1.3rem; color:#fff;">Website Katalog</h3>
+            <p class="text-muted" style="margin: 8px 0 16px; font-size: 0.9rem;">Katalog foto + video dengan zoom produk dan order per produk.</p>
+            <div style="font-size: 1.8rem; font-weight: 800; margin-bottom: 20px; color:#fff;">Rp2,5 juta</div>
             <ul style="margin-bottom: 24px; font-size: 0.92rem; color: var(--text-secondary);">
-              <li style="margin-bottom: 8px;">✓ Company Profile hingga 5 Halaman</li>
-              <li style="margin-bottom: 8px;">✓ Desain Eksklusif Sesuai Brand Identity</li>
+              <li style="margin-bottom: 8px;">✓ Katalog foto + video, zoom produk</li>
+              <li style="margin-bottom: 8px;">✓ Kategori &amp; pencarian produk</li>
               <li style="margin-bottom: 8px;">✓ Optimasi SEO On-Page Lokal</li>
-              <li style="margin-bottom: 8px;">✓ Galeri Portofolio &amp; Katalog Dinamis</li>
+              <li style="margin-bottom: 8px;">✓ Order per produk via WhatsApp</li>
               <li style="margin-bottom: 8px;">✓ 3x Revisi &amp; Support Prioritas 1 Bulan</li>
             </ul>
             <a href="/kontak" data-route="/kontak" class="btn btn-primary btn-full">Pilih Paket Bisnis</a>
