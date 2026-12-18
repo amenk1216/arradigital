@@ -148,7 +148,7 @@ function formatIDR(amount) {
 // ============================================================================
 
 function renderHomeView() {
-  document.title = `ARRA DIGITAL | Website UMKM mulai Rp199 ribu`;
+  document.title = `ARRA DIGITAL | Katalog Grosir Online, Landing Page UMKM mulai Rp199 ribu`;
   const app = document.getElementById('app-main');
   const wa = 'https://wa.me/6281317028494?text=Halo%20Arra%20Digital%2C%20saya%20mau%20dibuatkan%20contoh%20gratis%20untuk%20usaha%20saya.';
   app.innerHTML = `
@@ -234,7 +234,6 @@ function renderHomeView() {
       <ul><li>✓ Dashboard &amp; laporan</li><li>✓ Order terkelola</li><li>✓ Automasi WhatsApp</li><li>✓ Konsultasi gratis</li></ul></div>
     </div></section>
   <section class="ad-sec"><h2>Sering <span>Ditanyakan</span></h2><p class="ad-sub"></p><div class="ad-faq">
-    <details><summary>Berapa lama pengerjaan website?</summary><p>Landing page sederhana bisa cepat setelah materi lengkap. Website katalog dan web app menyesuaikan kebutuhan, dibicarakan di awal supaya jelas.</p></details>
     <details><summary>Benar mulai Rp199 ribu?</summary><p>Benar, untuk Landing Page UMKM satu halaman. Paket di atasnya untuk kebutuhan lebih besar, semua harga tampil terbuka.</p></details>
     <details><summary>Bisa minta desain khusus?</summary><p>Bisa. Ceritakan kebutuhan dan contoh gaya yang kamu suka, kami buatkan contohnya dulu sebelum lanjut.</p></details>
     <details><summary>Setelah jadi, dapat dukungan?</summary><p>Dapat. Website bisa dikembangkan pelan-pelan, dari landing page naik ke katalog dan sistem seiring usaha tumbuh.</p></details>
@@ -1091,19 +1090,34 @@ function renderWebsiteServiceView() {
             <a href="/kontak" data-route="/kontak" class="btn btn-secondary btn-full">Konsultasi Paket</a>
           </div>
 
+          <div class="card pricing-card">
+            <h3 style="font-size: 1.3rem;">Website Bisnis</h3>
+            <p class="text-muted" style="margin: 8px 0 16px; font-size: 0.9rem;">Profil usaha lengkap untuk toko yang ingin terlihat resmi.</p>
+            <div style="font-size: 1.8rem; font-weight: 800; margin-bottom: 20px;">Rp750 ribu</div>
+            <ul style="margin-bottom: 24px; font-size: 0.92rem; color: var(--text-secondary);">
+              <li style="margin-bottom: 8px;">✓ Profil usaha &amp; katalog sederhana</li>
+              <li style="margin-bottom: 8px;">✓ Google Maps &amp; kontak lengkap</li>
+              <li style="margin-bottom: 8px;">✓ Form order WhatsApp</li>
+              <li style="margin-bottom: 8px;">✓ 2x Revisi Tampilan</li>
+            </ul>
+            <a href="/kontak" data-route="/kontak" class="btn btn-secondary btn-full">Pilih Website Bisnis</a>
+          </div>
+
           <div class="card pricing-card" style="border-color: var(--accent-blue); background: linear-gradient(180deg, #1A2C4E 0%, #15223C 100%); color:#fff;">
             <span class="badge-pill badge-blue" style="margin-bottom: 12px;">Paling Direkomendasikan</span>
             <h3 style="font-size: 1.3rem; color:#fff;">Website Katalog</h3>
             <p class="text-muted" style="margin: 8px 0 16px; font-size: 0.9rem;">Katalog foto + video dengan zoom produk dan order per produk.</p>
             <div style="font-size: 1.8rem; font-weight: 800; margin-bottom: 20px; color:#fff;">Rp2,5 juta</div>
             <ul style="margin-bottom: 24px; font-size: 0.92rem; color: var(--text-secondary);">
-              <li style="margin-bottom: 8px;">✓ Katalog foto + video, zoom produk</li>
+              <li style="margin-bottom: 8px;">✓ Basic Rp2,5jt: maks 20 model, foto + harga seri</li>
+              <li style="margin-bottom: 8px;">✓ Business Rp3,5jt: maks 50 model, video + zoom</li>
+              <li style="margin-bottom: 8px;">✓ Platform mulai Rp5jt: admin update sendiri + analitik</li>
               <li style="margin-bottom: 8px;">✓ Kategori &amp; pencarian produk</li>
               <li style="margin-bottom: 8px;">✓ Optimasi SEO On-Page Lokal</li>
               <li style="margin-bottom: 8px;">✓ Order per produk via WhatsApp</li>
               <li style="margin-bottom: 8px;">✓ 3x Revisi &amp; Support Prioritas 1 Bulan</li>
             </ul>
-            <a href="/kontak" data-route="/kontak" class="btn btn-primary btn-full">Pilih Paket Bisnis</a>
+            <a href="https://katalog.arsyilamode.my.id/" target="_blank" rel="noopener" class="btn btn-primary btn-full">Lihat Demo Katalog</a>
           </div>
 
           <div class="card pricing-card">
