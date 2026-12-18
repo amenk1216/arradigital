@@ -153,7 +153,7 @@ function renderHomeView() {
   const wa = 'https://wa.me/6281317028494?text=Halo%20Arra%20Digital%2C%20saya%20mau%20dibuatkan%20contoh%20gratis%20untuk%20usaha%20saya.';
   app.innerHTML = `
   <style>
-    .ad-hero{position:relative;margin:22px 3vw 0;border-radius:28px;overflow:hidden;min-height:560px;background:linear-gradient(100deg,rgba(10,16,30,.88) 30%,rgba(10,16,30,.45)),url('/assets/project-dashboard.png') center/cover;display:flex;align-items:center;padding:64px 6vw}
+    .ad-hero{position:relative;margin:22px 3vw 0;border-radius:28px;overflow:hidden;min-height:560px;background:linear-gradient(100deg,rgba(10,16,30,.88) 30%,rgba(10,16,30,.45)),url('/assets/project-katalog.jpg') center/cover;display:flex;align-items:center;padding:64px 6vw}
     .ad-hero-card{background:rgba(255,255,255,.94);border-radius:24px;padding:42px;max-width:640px;box-shadow:0 30px 70px rgba(0,0,0,.35);color:#1c2430;animation:adUp .8s ease both}
     .ad-hero h1{font-size:46px;line-height:1.12;color:#1c2430}.ad-hero h1 span{color:#f26522}
     .ad-hero p{color:#4a5568;line-height:1.65;margin:18px 0 24px;font-size:17px}
@@ -189,14 +189,18 @@ function renderHomeView() {
     @media(max-width:960px){.ad-project,.ad-services,.ad-pricing{grid-template-columns:1fr}.ad-hero h1{font-size:34px}.ad-hero{padding:36px 22px}.ad-hero-card{padding:28px}}
   </style>
   <div class="ad-hero"><div class="ad-hero-card">
-    <h1><span>Arra Digital</span> Siap Mewujudkan Transformasi Digital Usahamu</h1>
-    <p>Kami membangun website berkualitas untuk mendorong pertumbuhan usaha, efisiensi operasional, dan pelanggan yang lebih mudah order. Paket UMKM mulai <b>Rp199 ribu</b>, minta contoh gratis dulu.</p>
-    <a class="ad-btn" href="/website" data-route="/website">Lihat Paket</a>
+    <h1>Katalog <span>Grosir Online</span> — Reseller Lihat Model, Harga Seri, Langsung Order WA</h1>
+    <p>Satu link untuk langgananmu: model terbaru, foto, video, bahan, ukuran, serian warna/ukuran, harga per pcs dan total seri, lalu klik WhatsApp pada model yang diminati. Landing page UMKM mulai <b>Rp199 ribu</b>, katalog grosir mulai <b>Rp2,5 juta</b>, contoh gratis dulu.</p>
+    <a class="ad-btn" href="https://katalog.arsyilamode.my.id/" target="_blank" rel="noopener">Lihat Demo Katalog</a>
     <a class="ad-btn-wa" href="${wa}" target="_blank" rel="noopener">Chat WhatsApp</a>
   </div></div>
   <div class="ad-strip"><span>Arra Laundry</span><span>Arsyila Mode</span><span>Kost Hagia Sophia</span><span>UMKM Indonesia</span></div>
   <section class="ad-sec"><h2>Highlight <span>Project</span></h2>
     <p class="ad-sub">Pengerjaan nyata yang kami bangun dan dipakai, bukan mockup asal.</p>
+    <div class="ad-project"><img src="/assets/project-katalog.jpg" alt="Katalog grosir Arsyila Mode">
+      <div class="txt"><h3>Katalog Grosir Arsyila Mode</h3>
+      <p>37 model abaya dan top serian 4 pcs, foto dan video tiap model, zoom fit-to-screen, harga per pcs dan total seri, tombol WhatsApp per model. Pemilik toko update model baru sendiri dari admin, tanpa upload ulang semua katalog.</p>
+      <a class="ad-more" href="https://katalog.arsyilamode.my.id/" target="_blank" rel="noopener">Lihat Demo Langsung</a></div></div>
     <div class="ad-project"><img src="/assets/project-laundry.png" alt="Website laundry dua cabang">
       <div class="txt"><h3>Website Laundry 2 Cabang</h3>
       <p>Website laundry dengan halaman terpisah per cabang: harga, alamat, jam buka, dan rute Google Maps tidak tercampur. Pelanggan langsung tahu cabang terdekat dan order via WhatsApp.</p>
@@ -212,10 +216,10 @@ function renderHomeView() {
   </section>
   <section class="ad-sec"><h2>Layanan <span>Kami</span></h2><p class="ad-sub"></p>
     <div class="ad-services">
-      <div class="ad-svc"><div class="ad-ico">◈</div><div><h3>Desain UI/UX Modern</h3><p>Tampilan yang membuat pelanggan percaya dalam 5 detik pertama dan mudah order dari HP.</p></div></div>
-      <div class="ad-svc"><div class="ad-ico">⬢</div><div><h3>Pengembangan Website Profesional</h3><p>Landing page, website bisnis, katalog, sampai web app. Cepat, rapi, dan siap dibagikan ke sosmed.</p></div></div>
-      <div class="ad-svc"><div class="ad-ico">⚙</div><div><h3>Integrasi Sistem &amp; Automasi</h3><p>Tombol WhatsApp, form order, katalog online, dan automasi chat supaya operasional lebih ringan.</p></div></div>
-      <div class="ad-svc"><div class="ad-ico">✚</div><div><h3>Maintenance &amp; Dukungan</h3><p>Website dijaga tetap online dan bisa dikembangkan pelan-pelan mengikuti pertumbuhan usahamu.</p></div></div>
+      <div class="ad-svc"><div class="ad-ico">◈</div><div><h3>Katalog Grosir Serian</h3><p>Serian warna dan serian ukuran dibedakan rapi, harga per pcs dan total seri tampil jelas, reseller tidak tanya berulang.</p></div></div>
+      <div class="ad-svc"><div class="ad-ico">⬢</div><div><h3>Update Model Sendiri</h3><p>Paket platform dilengkapi admin sederhana: tambah model baru, foto, video, dan harga tanpa menunggu jasa website.</p></div></div>
+      <div class="ad-svc"><div class="ad-ico">⚙</div><div><h3>Harga Grosir &amp; Ecer Terpisah</h3><p>Website grosir dan ecer bisa dipisah supaya harga langganan tidak bentrok dengan harga pembeli satuan.</p></div></div>
+      <div class="ad-svc"><div class="ad-ico">✚</div><div><h3>Analitik Model Terlaris</h3><p>Lihat model yang paling banyak dibuka dan diklik ke WhatsApp, plus link berkode per langganan pada paket platform.</p></div></div>
     </div></section>
   <section class="ad-sec"><h2>Harga <span>Jelas</span></h2>
     <p class="ad-sub">Satu tangga harga dari pintu masuk sampai sistem usaha. Angka yang sama di website, sosmed, dan chat.</p>
@@ -225,7 +229,7 @@ function renderHomeView() {
       <div class="ad-card"><div class="ad-tag">PROFIL USAHA</div><h3 style="margin-top:10px">Website Bisnis</h3><div class="ad-price">Rp750 ribu</div><div class="ad-per">sekali bayar</div>
       <ul><li>✓ Profil usaha lengkap</li><li>✓ Katalog sederhana</li><li>✓ Google Maps &amp; kontak</li><li>✓ Form order WhatsApp</li></ul></div>
       <div class="ad-card hot"><div class="ad-tag">PALING DICARI</div><h3 style="margin-top:10px">Website Katalog</h3><div class="ad-price">Rp2,5 juta</div><div class="ad-per">sekali bayar</div>
-      <ul><li>✓ Katalog foto + video</li><li>✓ Zoom produk</li><li>✓ Kategori &amp; pencarian</li><li>✓ Order per produk</li></ul></div>
+      <ul><li>✓ Basic Rp2,5jt: maks 20 model</li><li>✓ Business Rp3,5jt: maks 50 model, video + zoom</li><li>✓ Platform mulai Rp5jt: admin + analitik</li><li>✓ Harga seri &amp; per pcs, order WA per model</li><li>✓ DP 50%, garansi bug 30 hari</li></ul><a class="ad-more" href="https://katalog.arsyilamode.my.id/" target="_blank" rel="noopener">Lihat Demo</a></div>
       <div class="ad-card"><div class="ad-tag">SISTEM USAHA</div><h3 style="margin-top:10px">Web App</h3><div class="ad-price">mulai Rp5 juta</div><div class="ad-per">sesuai kebutuhan</div>
       <ul><li>✓ Dashboard &amp; laporan</li><li>✓ Order terkelola</li><li>✓ Automasi WhatsApp</li><li>✓ Konsultasi gratis</li></ul></div>
     </div></section>
@@ -234,6 +238,10 @@ function renderHomeView() {
     <details><summary>Benar mulai Rp199 ribu?</summary><p>Benar, untuk Landing Page UMKM satu halaman. Paket di atasnya untuk kebutuhan lebih besar, semua harga tampil terbuka.</p></details>
     <details><summary>Bisa minta desain khusus?</summary><p>Bisa. Ceritakan kebutuhan dan contoh gaya yang kamu suka, kami buatkan contohnya dulu sebelum lanjut.</p></details>
     <details><summary>Setelah jadi, dapat dukungan?</summary><p>Dapat. Website bisa dikembangkan pelan-pelan, dari landing page naik ke katalog dan sistem seiring usaha tumbuh.</p></details>
+  <details><summary>Saya bisa tambah atau ganti model sendiri?</summary><p>Bisa pada paket Platform mulai Rp5 juta, lewat admin sederhana. Paket Basic dan Business update-nya dibantu kami per batch.</p></details>
+    <details><summary>Harga grosir bisa disembunyikan dari pembeli ecer?</summary><p>Bisa. Harga dapat tampil terbuka, disembunyikan, atau website grosir dan ecer dibuat terpisah.</p></details>
+    <details><summary>Bayar bagaimana?</summary><p>DP 50% untuk memulai, pelunasan sebelum website resmi diluncurkan. Contoh tampilan memakai nama dan logo tokomu gratis dulu.</p></details>
+    <details><summary>Berapa lama pengerjaannya?</summary><p>Katalog Basic sekitar 5–7 hari kerja, Business 7–10 hari kerja, Platform 10–14 hari kerja setelah foto, video, dan data model lengkap.</p></details>
   </div></section>`;
 }
 
