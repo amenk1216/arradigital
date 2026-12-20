@@ -1,16 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
-  <defs>
-    <linearGradient id="arraGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#4778FF" />
-      <stop offset="100%" stop-color="#7657E8" />
-    </linearGradient>
-    <linearGradient id="arraGlow" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#17294A" />
-      <stop offset="100%" stop-color="#10182B" />
-    </linearGradient>
-  </defs>
-  <rect width="48" height="48" rx="12" fill="url(#arraGlow)" stroke="#4778FF" stroke-width="1.5" stroke-opacity="0.3" />
-  <path d="M24 10L35 34H28.5L26 28H22L19.5 34H13L24 10Z" fill="url(#arraGrad)" />
-  <polygon points="24,17 21,24 27,24" fill="#10182B" />
-  <circle cx="24" cy="20.5" r="1.5" fill="#FFFFFF" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs><linearGradient id="gold" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#FFE27A"/><stop offset="100%" stop-color="#B97A00"/></linearGradient></defs>
+  <circle cx="24" cy="24" r="23" fill="#05070D"/><circle cx="24" cy="24" r="22" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M10 36 L22 12 L34 36 L28.5 36 L22 22 L15.5 36 Z" fill="url(#gold)"/>
+  <path d="M25 12 H31 C38 12 42 17 42 24 C42 31 38 36 31 36 H18 L21 31 H31 C35 31 37 28 37 24 C37 20 35 17 31 17 H28 Z" fill="#E5E7EB"/>
 </svg>

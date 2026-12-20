@@ -1,20 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" width="200" height="48" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="220" height="48" fill="none">
   <defs>
-    <linearGradient id="logoGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#4778FF" />
-      <stop offset="100%" stop-color="#7657E8" />
+    <linearGradient id="gold" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE27A"/><stop offset="55%" stop-color="#F5B301"/><stop offset="100%" stop-color="#B97A00"/>
     </linearGradient>
-    <linearGradient id="bgBox" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#17294A" />
-      <stop offset="100%" stop-color="#10182B" />
+    <linearGradient id="silver" x1="20" y1="4" x2="48" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#9AA3B2"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#bgBox)" stroke="#4778FF" stroke-width="1.5" stroke-opacity="0.4" />
-  <path d="M24 10L35 34H28.5L26 28H22L19.5 34H13L24 10Z" fill="url(#logoGrad)" />
-  <polygon points="24,17 21,24 27,24" fill="#10182B" />
-  <circle cx="24" cy="20.5" r="1.5" fill="#FFFFFF" />
-
-  <text x="56" y="27" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">ARRA</text>
-  <text x="110" y="27" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#4778FF" letter-spacing="0.5">DIGITAL</text>
-  <text x="56" y="38" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="8.5" font-weight="500" fill="#94A3B8" letter-spacing="1.2">AI &amp; DIGITAL SOLUTIONS</text>
+  <circle cx="24" cy="24" r="22" fill="#05070D"/>
+  <circle cx="24" cy="24" r="21" fill="none" stroke="url(#gold)" stroke-width="1.6"/>
+  <path d="M10 36 L22 12 L34 36 L28.5 36 L22 22 L15.5 36 Z" fill="url(#gold)"/>
+  <path d="M25 12 H31 C38 12 42 17 42 24 C42 31 38 36 31 36 H18 L21 31 H31 C35 31 37 28 37 24 C37 20 35 17 31 17 H28 Z" fill="url(#silver)" opacity="0.95"/>
+  <text x="54" y="27" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">ARRA</text>
+  <text x="112" y="27" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#F5B301" letter-spacing="0.5">DIGITAL</text>
+  <text x="54" y="39" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="8" font-weight="600" fill="#CBD5E1" letter-spacing="2.2">CREATE | INSPIRE | GROW</text>
 </svg>
