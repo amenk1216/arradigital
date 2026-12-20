@@ -9,7 +9,7 @@ const STATE = {
   settings: {
     business_name: 'ARRA DIGITAL',
     tagline: 'Solusi Digital Cerdas untuk Bisnis dan Kreator Indonesia.',
-    public_whatsapp: '6281317028494',
+    public_whatsapp: '6285187832067',
     public_contact_email: 'halo@arradigital.my.id',
     domain: 'arradigital.my.id',
     currency: 'IDR'
@@ -139,7 +139,7 @@ function updateGlobalBranding() {
     if (el.tagName === 'A') el.href = `mailto:${STATE.settings.public_contact_email}`;
   });
 
-  const waNumber = STATE.settings.public_whatsapp || '6281317028494';
+  const waNumber = STATE.settings.public_whatsapp || '6285187832067';
   const floatingWa = document.getElementById('floating-wa-btn');
   if (floatingWa) {
     const defaultMsg = `Halo ${STATE.settings.business_name}, saya ingin konsultasi.`;
@@ -445,7 +445,7 @@ async function renderProductDetailView(slug) {
 
     const isQuote = prod.price === 0;
     const isSample = prod.name.includes('Sampel Demo');
-    const waNumber = STATE.settings.public_whatsapp || '6281317028494';
+    const waNumber = STATE.settings.public_whatsapp || '6285187832067';
     const waInquiryText = `Halo Arra Digital, saya ingin menanyakan tentang produk *${prod.name}*. Boleh minta informasi lebih lanjut?`;
     const waInquiryUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(waInquiryText)}`;
 
@@ -1451,7 +1451,7 @@ function renderAboutView() {
 function renderContactView() {
   document.title = `Kontak Resmi | ARRA DIGITAL`;
   const app = document.getElementById('app-main');
-  const wa = STATE.settings.public_whatsapp || '6281317028494';
+  const wa = STATE.settings.public_whatsapp || '6285187832067';
   const email = STATE.settings.public_contact_email || 'halo@arradigital.my.id';
 
   app.innerHTML = `
@@ -1526,7 +1526,7 @@ function handleContactInquiry(e) {
   const topic = document.getElementById('inq_topic').value;
   const msg = document.getElementById('inq_msg').value.trim();
 
-  const businessWa = STATE.settings.public_whatsapp || '6281317028494';
+  const businessWa = STATE.settings.public_whatsapp || '6285187832067';
   const text = `Halo Arra Digital,\n\nNama: ${name}\nNo WA: ${wa}\nTopik: ${topic}\nPesan: ${msg || '-'}\n\nSaya ingin konsultasi lebih lanjut. Terima kasih!`;
   window.open(`https://wa.me/${businessWa}?text=${encodeURIComponent(text)}`, '_blank');
 }
