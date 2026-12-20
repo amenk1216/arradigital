@@ -490,7 +490,7 @@ function populateSettingsForm() {
   const gasInput = document.getElementById("gas-endpoint-url");
   if (gasInput) gasInput.value = STATE.gasUrl || "";
 
-  const waNumber = (STATE.config.whatsapp && STATE.config.whatsapp.number) || (window.CONFIG && CONFIG.whatsapp.number) || "6281317028494";
+  const waNumber = (STATE.config.whatsapp && STATE.config.whatsapp.number) || (window.CONFIG && CONFIG.whatsapp.number) || "6285187832067";
   const waMsg = (STATE.config.whatsapp && STATE.config.whatsapp.defaultMessage) || (window.CONFIG && CONFIG.whatsapp.defaultMessage) || "Halo Arra Digital, saya ingin konsultasi.";
   const brandName = (STATE.config.brand && STATE.config.brand.name) || (window.CONFIG && CONFIG.brand.name) || "Arra Digital";
   const brandTagline = (STATE.config.brand && STATE.config.brand.tagline) || (window.CONFIG && CONFIG.brand.tagline) || "Studio Website & Produk Digital";

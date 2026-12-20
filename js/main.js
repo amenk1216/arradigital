@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", () => {
  * Membentuk URL WhatsApp lengkap dari nomor dan pesan yang di-encode
  */
 function getWhatsAppUrl(message) {
-  const number = (CONFIG.whatsapp && CONFIG.whatsapp.number) || "6281317028494";
+  const number = (CONFIG.whatsapp && CONFIG.whatsapp.number) || "6285187832067";
   const text = message || (CONFIG.whatsapp && CONFIG.whatsapp.defaultMessage) || "Halo Arra Digital, saya ingin konsultasi.";
   return `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
 }
@@ -322,7 +322,7 @@ function injectJsonLd() {
     "name": CONFIG.brand ? CONFIG.brand.name : "Arra Digital",
     "url": `https://${CONFIG.brand ? CONFIG.brand.domain : "arradigital.my.id"}/`,
     "description": CONFIG.brand ? CONFIG.brand.tagline : "Studio Website & Produk Digital",
-    "telephone": `+${CONFIG.whatsapp ? CONFIG.whatsapp.number : "6281317028494"}`,
+    "telephone": `+${CONFIG.whatsapp ? CONFIG.whatsapp.number : "6285187832067"}`,
     "priceRange": `Rp ${new Intl.NumberFormat("id-ID").format(minPrice)} - Rp ${new Intl.NumberFormat("id-ID").format(maxPrice)}`,
     "address": {
       "@type": "PostalAddress",

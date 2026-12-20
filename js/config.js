@@ -12,7 +12,7 @@ const CONFIG = {
     year: 2026
   },
   whatsapp: {
-    number: "6281317028494",
+    number: "6285187832067",
     defaultMessage: "Halo Arra Digital, saya ingin konsultasi."
   },
   theme: {

@@ -286,7 +286,7 @@
       db.orders.unshift(newOrder);
       saveLocalDb(db);
 
-      const waNumber = db.settings.public_whatsapp || '6281317028494';
+      const waNumber = db.settings.public_whatsapp || '6285187832067';
       const waMsg = `Halo Arra Digital, saya sudah memesan:\n\n*ID Pesanan:* ${orderId}\n*Produk:* ${prod.name}\n*Harga:* Rp ${Number(prod.price).toLocaleString('id-ID')}\n*Nama:* ${body.customer_name}\n\nMohon konfirmasi rekening pembayaran & proses serah terima.`;
       const waUrl = `https://wa.me/${waNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(waMsg)}`;
 
@@ -709,7 +709,7 @@ ${JSON.stringify(fallback.data, null, 2)}
         settings: {
           business_name: 'ARRA DIGITAL',
           tagline: 'Solusi Digital Cerdas untuk Bisnis dan Kreator Indonesia.',
-          public_whatsapp: '6281317028494',
+          public_whatsapp: '6285187832067',
           public_contact_email: 'halo@arradigital.my.id',
           domain: 'arradigital.my.id',
           currency: 'IDR'

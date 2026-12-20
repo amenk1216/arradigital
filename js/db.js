@@ -262,7 +262,7 @@ function seedInitialData() {
       ['business_name', process.env.PUBLIC_BUSINESS_NAME || 'ARRA DIGITAL'],
       ['tagline', process.env.PUBLIC_TAGLINE || 'Solusi Digital Cerdas untuk Bisnis dan Kreator Indonesia.'],
       ['public_contact_email', process.env.PUBLIC_EMAIL || 'halo@arradigital.my.id'],
-      ['public_whatsapp', process.env.PUBLIC_WHATSAPP || '6281317028494'],
+      ['public_whatsapp', process.env.PUBLIC_WHATSAPP || '6285187832067'],
       ['currency', 'IDR'],
       ['domain', process.env.PUBLIC_DOMAIN || 'arradigital.my.id']
     ];
