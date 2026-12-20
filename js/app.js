@@ -95,6 +95,10 @@ async function fetchInitialData() {
     const settingsData = await settingsRes.json();
     if (settingsData.success) {
       STATE.settings = { ...STATE.settings, ...settingsData.settings };
+      // Nomor pribadi lama tidak boleh tampil publik; paksa nomor bisnis.
+      if (STATE.settings.public_whatsapp === '6281317028494') {
+        STATE.settings.public_whatsapp = '6285187832067';
+      }
       updateGlobalBranding();
     }
 
