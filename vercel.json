@@ -5,7 +5,7 @@
       "destination": "/admin.html"
     },
     {
-      "source": "/((?!_vercel/).*)",
+      "source": "/((?!_vercel/|contoh/).*)",
       "destination": "/index.html"
     }
   ],
