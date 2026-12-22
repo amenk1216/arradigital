@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contoh Mockup — Kedai Kopi Seret</title><meta name="description" content="Contoh mockup landing page Kedai Kopi Seret, Jakarta Selatan. Dibuat Arra Digital.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#222;background:#faf5ee}
+.label{background:#111;color:#fff;text-align:center;font-size:12px;letter-spacing:.12em;padding:8px}
+.hero{background:radial-gradient(900px 500px at 85% -10%,#b07a3f55,transparent),linear-gradient(150deg,#2a180c,#000000cc);color:#fff;padding:64px 22px 72px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-90px;bottom:-130px;width:320px;height:320px;border:2px solid #b07a3f66;border-radius:50%}
+.hero:before{content:"";position:absolute;left:-120px;top:-160px;width:300px;height:300px;border:2px solid #f5b04c33;border-radius:50%}
+.wrap{max-width:960px;margin:auto;position:relative;z-index:1}
+.kicker{color:#e8c9a0;letter-spacing:.28em;font-size:12px;font-weight:700}
+h1{font-family:Georgia,serif;font-size:clamp(40px,8vw,72px);line-height:1.02;margin:14px 0}
+h1 em{color:#f5b04c;font-style:italic}
+.head{font-size:clamp(20px,3.4vw,30px);font-weight:700;max-width:640px}
+.sub{opacity:.88;max-width:600px;line-height:1.6}
+.btn{display:inline-block;padding:15px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:10px 8px 0 0}
+.gold{background:linear-gradient(90deg,#e07b24,#f5b04c);color:#1a1206}.ghost{border:1px solid #ffffff88;color:#fff}
+.chips span{display:inline-block;border:1px solid #ffffff44;border-radius:999px;padding:7px 13px;margin:16px 6px 0 0;font-size:13px}
+section{padding:52px 22px}h2{font-family:Georgia,serif;font-size:clamp(28px,5vw,42px);margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.card{background:#fff;border-radius:20px;padding:24px;box-shadow:0 10px 30px #00000014;border-top:4px solid #b07a3f}
+.num{color:#b07a3f;font-weight:900;letter-spacing:.15em}.card p,.muted{color:#555;line-height:1.6}
+.dark{background:#2a180c;color:#fff}.dark .muted{color:#ddd}
+.price{font-size:clamp(40px,7vw,64px);font-weight:900;color:#e07b24}
+.wa{background:#22c55e;color:#062b14}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fffffff2;backdrop-filter:blur(8px);display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px #0002;z-index:2}
+.sticky a{flex:1;text-align:center;padding:14px;border-radius:14px;font-weight:800;text-decoration:none}
+footer{padding:28px 22px 110px;text-align:center;color:#666;font-size:13px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.hero-img{position:relative}.hero-img img{width:100%;height:520px;object-fit:cover;border-radius:32px;box-shadow:0 30px 70px #0008;border:4px solid #ffffff33}
+.hero-img figcaption,.img-note{position:absolute;left:16px;bottom:16px;background:#111c;color:#fff;font-size:12px;padding:7px 12px;border-radius:999px;letter-spacing:.06em}
+.badge-float{position:absolute;top:18px;right:-8px;background:linear-gradient(90deg,#e07b24,#f5b04c);color:#1a1206;font-weight:900;padding:12px 18px;border-radius:16px;transform:rotate(3deg);box-shadow:0 14px 30px #0006}
+.menu-card{padding:0;overflow:hidden}.menu-card img{width:100%;height:210px;object-fit:cover;display:block;transition:transform .5s}.menu-card:hover img{transform:scale(1.06)}
+.menu-body{padding:22px}.img-wrap{position:relative;overflow:hidden}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.strip img{width:100%;height:190px;object-fit:cover;border-radius:20px}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr}.hero-img img{height:340px}.strip{grid-template-columns:1fr 1fr}.strip img{height:140px}}
+@media(max-width:640px){.btn{display:block;text-align:center}}
+.feature{display:grid;grid-template-columns:1.15fr .85fr;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px #0002;margin-top:24px}.feature .img-wrap img{width:100%;height:100%;min-height:360px;object-fit:cover;display:block}.best{position:absolute;top:18px;left:18px;background:#e07b24;color:#fff;font-weight:900;padding:10px 16px;border-radius:999px}.feature-body{padding:34px}.feature-body li{margin:10px 0;color:#555}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}.step{background:#fff;border-radius:22px;padding:26px;box-shadow:0 10px 30px #0001}.step b{font-size:42px;color:#e07b24}.info-band{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}.info{background:#f5b04c;color:#2a180c;border-radius:22px;padding:26px}.info h3{margin-top:0}.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}@media(max-width:820px){.feature{grid-template-columns:1fr}.feature .img-wrap img{min-height:280px}}@media(max-width:640px){.sticky a:first-child{flex:2}.sticky a:last-child{flex:1}}
+/* Animasi halus profesional: hanya transform/opacity agar ringan di HP */
+.hero-img{overflow:hidden;border-radius:32px}
+.hero-img img{animation:heroZoom 16s ease-in-out infinite alternate;transform-origin:center;will-change:transform}
+@keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.075)}}
+.hero .kicker,.hero h1,.hero .head,.hero .sub,.hero .btn,.hero .chips{animation:heroRise .85s cubic-bezier(.22,1,.36,1) backwards}
+.hero h1{animation-delay:.12s}.hero .head{animation-delay:.28s}.hero .sub{animation-delay:.42s}.hero .btn{animation-delay:.56s}.hero .chips{animation-delay:.7s}
+@keyframes heroRise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+h1 em{background:linear-gradient(90deg,#f5b04c,#ffe0a3,#f5b04c);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:keywordShine 5s ease-in-out infinite}
+@keyframes keywordShine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.badge-float{animation:badgeFloat 3.6s ease-in-out infinite}
+@keyframes badgeFloat{0%,100%{transform:rotate(3deg) translateY(0) scale(1);box-shadow:0 14px 30px #0006}50%{transform:rotate(2deg) translateY(-5px) scale(1.025);box-shadow:0 20px 38px #0007}}
+.best{animation:bestPulse 3.2s ease-in-out infinite}
+@keyframes bestPulse{0%,100%{transform:scale(1);box-shadow:0 8px 22px #e07b2440}50%{transform:scale(1.045);box-shadow:0 12px 30px #e07b2466}}
+.btn.gold,.btn.wa,.sticky a:first-child{animation:ctaPulse 3.4s ease-in-out infinite}
+@keyframes ctaPulse{0%,100%{box-shadow:0 8px 22px #e07b2433}50%{box-shadow:0 12px 34px #22c55e55}}
+.btn{transition:transform .25s ease,box-shadow .25s ease}.btn:active{transform:scale(.98)}
+@media(hover:hover){.btn:hover{transform:translateY(-2px)}.card{transition:transform .35s ease,box-shadow .35s ease}.card:hover{transform:translateY(-5px);box-shadow:0 18px 42px #0000001f}}
+.reveal .card,.reveal .step,.reveal .info,.reveal .strip img{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.reveal.show .card,.reveal.show .step,.reveal.show .info,.reveal.show .strip img{opacity:1;transform:translateY(0)}
+.reveal.show .grid .card:nth-child(1),.reveal.show .steps .step:nth-child(1),.reveal.show .strip img:nth-child(1){transition-delay:.05s}
+.reveal.show .grid .card:nth-child(2),.reveal.show .steps .step:nth-child(2),.reveal.show .strip img:nth-child(2){transition-delay:.16s}
+.reveal.show .grid .card:nth-child(3),.reveal.show .steps .step:nth-child(3),.reveal.show .strip img:nth-child(3){transition-delay:.27s}
+.reveal.show .grid .card:nth-child(4){transition-delay:.38s}
+.reveal.show .grid .card:nth-child(5){transition-delay:.49s}
+.reveal.show .grid .card:nth-child(6){transition-delay:.6s}
+.reveal.show .info-band .info:nth-child(1){transition-delay:.38s}.reveal.show .info-band .info:nth-child(2){transition-delay:.49s}
+.menu-card .num,.step b{display:inline-block}
+.reveal.show .menu-card .num,.reveal.show .step b{animation:numberPop .65s cubic-bezier(.22,1.4,.36,1) both}
+.reveal.show .grid .menu-card:nth-child(2) .num,.reveal.show .steps .step:nth-child(2) b{animation-delay:.16s}
+.reveal.show .grid .menu-card:nth-child(3) .num,.reveal.show .steps .step:nth-child(3) b{animation-delay:.27s}
+.reveal.show .grid .menu-card:nth-child(4) .num{animation-delay:.38s}
+.reveal.show .grid .menu-card:nth-child(5) .num{animation-delay:.49s}
+.reveal.show .grid .menu-card:nth-child(6) .num{animation-delay:.6s}
+@keyframes numberPop{from{opacity:0;transform:translateY(10px) scale(.82)}to{opacity:1;transform:translateY(0) scale(1)}}
+.price{display:inline-block;animation:priceGlow 4s ease-in-out infinite}
+@keyframes priceGlow{0%,100%{transform:scale(1);text-shadow:0 0 0 #e07b2400}50%{transform:scale(1.018);text-shadow:0 8px 28px #e07b2440}}
+.feature .img-wrap img{transition:transform 1.2s ease}@media(hover:hover){.feature:hover .img-wrap img{transform:scale(1.045)}}
+@media(max-width:640px){.hero-img img{animation-duration:18s}@keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.045)}}.hero .kicker,.hero h1,.hero .head,.hero .sub,.hero .btn,.hero .chips{animation-duration:.7s}.reveal .card,.reveal .step,.reveal .info,.reveal .strip img{transform:translateY(20px)}}
+.reveal.settled .card,.reveal.settled .step,.reveal.settled .info,.reveal.settled .strip img{transition-delay:0s}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal,.reveal .card,.reveal .step,.reveal .info,.reveal .strip img{opacity:1!important;transform:none!important}.hero-img img{transform:none!important}h1 em{color:#f5b04c;-webkit-text-fill-color:#f5b04c}}
+</style></head><body>
+<div class="label">CONTOH MOCKUP — DIBUAT ARRA DIGITAL</div>
+<header class="hero"><div class="wrap hero-grid"><div><div class="kicker">KEDAI KOPI · JAKARTA SELATAN</div><h1>Kedai Kopi <em>Seret</em></h1>
+<div class="head">Kopi nikmat dan suasana santai — tempat ngopi, ngobrol, dan kerja tanpa ribet.</div><p class="sub">Profil usaha, pilihan menu, jam buka, lokasi, dan tombol pesan WhatsApp dalam satu halaman yang cepat dibuka.</p>
+<a class="btn gold" href="https://wa.me/6289688701597">Pesan via WhatsApp</a><a class="btn ghost" href="#menu">Lihat Menu</a>
+<div class="chips"><span>Jl. Sultan Iskandar Muda No.5A, Jakarta Selatan</span><span>Setiap hari 09.00–22.00</span></div></div>
+<figure class="hero-img" style="margin:0"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi kedai kopi"><div class="badge-float">Ngopi · Santai · Betah</div><figcaption>Foto contoh ilustrasi — bukan foto asli usaha</figcaption></figure>
+</div></header>
+<section class="reveal"><div class="wrap"><h2>Kenapa halaman ini membantu</h2><div class="grid"><div class="card"><h3>Menu mudah dilihat</h3><p>Pelanggan tahu pilihan kopi dan camilannya sebelum datang atau pesan.</p></div><div class="card"><h3>Lokasi jelas</h3><p>Alamat dan tombol peta membantu pelanggan menemukan kedainya.</p></div><div class="card"><h3>Pesan langsung</h3><p>Satu ketuk tombol WhatsApp, pelanggan langsung terhubung untuk pesan.</p></div></div></div></section>
+<section class="reveal"><div class="wrap"><h2>Paket unggulan</h2><p class="muted">Contoh tampilan paket, isi dan harga resmi dilengkapi sesuai data usaha.</p><div class="feature"><div class="img-wrap"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Paket Ngopi Santai"><span class="best">★ Paling Laris</span><span class="img-note">Foto contoh</span></div><div class="feature-body"><div class="num">PAKET FAVORIT</div><h2>Paket Ngopi Santai</h2><p class="muted">Satu paket lengkap untuk ngopi santai berdua atau sendiri.</p><ul><li>Kopi pilihan favorit</li><li>Camilan pendamping</li><li>Minuman segar</li><li>Suasana kedai yang nyaman</li></ul><a class="btn gold" href="https://wa.me/6289688701597">Pesan Paket Ini</a></div></div></div></section>
+<section id="menu" class="reveal" style="padding-top:0"><div class="wrap"><h2>Menu pilihan</h2>
+<p class="muted">Contoh tampilan dengan foto ilustrasi. Foto asli, menu, dan harga resmi dilengkapi sesuai data usaha.</p><div class="grid"><div class="card menu-card"><div class="img-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Kopi Susu"><span class="img-note">Foto contoh</span></div><div class="menu-body"><div class="num">01</div><h3>Kopi Susu</h3><p>Kopi susu creamy, favorit untuk ngopi santai.</p></div></div><div class="card menu-card"><div class="img-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Kopi Hitam"><span class="img-note">Foto contoh</span></div><div class="menu-body"><div class="num">02</div><h3>Kopi Hitam</h3><p>Kopi hitam pekat untuk yang suka rasa asli kopi.</p></div></div><div class="card menu-card"><div class="img-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Kopi Tubruk"><span class="img-note">Foto contoh</span></div><div class="menu-body"><div class="num">03</div><h3>Kopi Tubruk</h3><p>Kopi tubruk tradisional, mantap dan sederhana.</p></div></div><div class="card menu-card"><div class="img-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Minuman Segar"><span class="img-note">Foto contoh</span></div><div class="menu-body"><div class="num">04</div><h3>Minuman Segar</h3><p>Pilihan minuman dingin penyegar di siang hari.</p></div></div><div class="card menu-card"><div class="img-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Camilan"><span class="img-note">Foto contoh</span></div><div class="menu-body"><div class="num">05</div><h3>Camilan</h3><p>Camilan pendamping ngopi untuk menemani obrolan.</p></div></div><div class="card menu-card"><div class="img-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Makanan Ringan"><span class="img-note">Foto contoh</span></div><div class="menu-body"><div class="num">06</div><h3>Makanan Ringan</h3><p>Makanan ringan pengganjal perut saat santai.</p></div></div></div></div></section>
+<section class="reveal" style="padding-top:0"><div class="wrap"><h2>Kenapa pelanggan balik lagi</h2><div class="grid"><div class="card"><h3>Kopi nikmat</h3><p>Pilihan kopi untuk selera yang berbeda-beda.</p></div><div class="card"><h3>Suasana santai</h3><p>Cocok untuk ngobrol, kerja, atau istirahat sebentar.</p></div><div class="card"><h3>Pesan gampang</h3><p>Lihat menu, ketuk WhatsApp, langsung terhubung ke kedai.</p></div></div></div></section>
+<section class="reveal" style="padding-top:0"><div class="wrap"><h2>Suasana kedai kopi</h2><p class="muted">Foto contoh ilustrasi suasana, diganti foto asli usaha saat halaman resmi dibuat.</p><div class="strip"><img loading="lazy" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi suasana kedai kopi"> <img loading="lazy" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi suasana kedai kopi"> <img loading="lazy" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi suasana kedai kopi"> </div></div></section>
+<section class="reveal" style="padding-top:0"><div class="wrap"><h2>Cara pesan</h2><div class="steps"><div class="step"><b>1</b><h3>Pilih menu</h3><p class="muted">Lihat paket dan menu pilihan di halaman ini.</p></div><div class="step"><b>2</b><h3>Chat WhatsApp</h3><p class="muted">Ketuk tombol pesan dan sampaikan pesanan Anda.</p></div><div class="step"><b>3</b><h3>Ambil / antar</h3><p class="muted">Sesuai kesepakatan dengan usaha saat memesan.</p></div></div>
+<div class="info-band"><div class="info"><h3>Jam buka</h3><p>Buka setiap hari 09.00–22.00 WIB</p></div><div class="info"><h3>Area layanan</h3><p>Jakarta Selatan dan sekitarnya, sesuai jangkauan layanan usaha.</p></div></div></div></section>
+<section class="dark reveal"><div class="wrap"><h2>Kunjungi kami</h2><p class="muted">Jl. Sultan Iskandar Muda No.5A RT.3/RW.2, Jakarta Selatan 12240<br>Buka setiap hari 09.00–22.00 WIB</p>
+<a class="btn gold" href="https://wa.me/6289688701597">Pesan via WhatsApp</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Kedai+Kopi+Seret+Jl.+Sultan+Iskandar+Muda+No.5A+Jakarta+Selatan">Lihat Lokasi di Peta</a></div></section>
+<section class="reveal"><div class="wrap"><div class="kicker" style="color:#b07a3f">DIBUATKAN ARRA DIGITAL</div>
+<h2>Mau halaman seperti ini untuk usaha Anda?</h2><div class="price">Rp100 ribu</div>
+<p class="muted">Harga net khusus 5 UMKM pertama. Bayarnya setelah landing page jadi, bisa revisi sampai jadi, domain .my.id gratis tahun pertama, dibantu isi menu atau layanan pertama.</p>
+<a class="btn wa" href="https://wa.me/6285187832067?text=DEMO">Chat WhatsApp Arra Digital 0851-8783-2067 — ketik DEMO</a></div></section>
+<footer>Contoh mockup oleh Arra Digital · arradigital.my.id</footer>
+<div class="sticky"><a style="background:#22c55e;color:#062b14" href="https://wa.me/6289688701597">Pesan WhatsApp</a><a style="background:#eee;color:#222" href="https://www.google.com/maps/search/?api=1&query=Kedai+Kopi+Seret+Jl.+Sultan+Iskandar+Muda+No.5A+Jakarta+Selatan">Peta</a></div>
+<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");setTimeout(()=>e.target.classList.add("settled"),1500);io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>io.observe(el))</script></body></html>
