@@ -103,7 +103,25 @@ h1 em{background:linear-gradient(90deg,#fcd34d,#ffe0a3,#fcd34d);background-size:
 .reveal.settled .review-card,.reveal.settled .gallery figure,.reveal.settled .review-hero{transition-delay:0s}
 @media(max-width:700px){.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:140px}.gallery figure:first-child{grid-column:span 2;grid-row:auto}.review-score{font-size:52px}}
 @media(prefers-reduced-motion:reduce){.marquee-track{animation:none}.reveal .review-card,.reveal .gallery figure,.reveal .review-hero{opacity:1!important;transform:none!important}}
-</style></head><body>
+
+/* Fail-safe reveal: konten terlihat secara default (tanpa JS/observer).
+   Keadaan tersembunyi HANYA bila html.js-reveal dipasang script kepala,
+   dan script kepala memasang timeout penyelamat yang mencabutnya. */
+.reveal,.reveal .card,.reveal .step,.reveal .info,.reveal .strip img,.reveal .review-card,.reveal .gallery figure,.reveal .review-hero{opacity:1;transform:none}
+html.js-reveal .reveal:not(.show){opacity:0;transform:translateY(26px)}
+html.js-reveal .reveal:not(.show) .card,html.js-reveal .reveal:not(.show) .step,html.js-reveal .reveal:not(.show) .info,html.js-reveal .reveal:not(.show) .strip img{opacity:0;transform:translateY(30px)}
+html.js-reveal .reveal:not(.show) .review-card,html.js-reveal .reveal:not(.show) .gallery figure,html.js-reveal .reveal:not(.show) .review-hero{opacity:0;transform:translateY(28px)}
+@media(prefers-reduced-motion:reduce){html.js-reveal .reveal:not(.show),html.js-reveal .reveal:not(.show) .card,html.js-reveal .reveal:not(.show) .step,html.js-reveal .reveal:not(.show) .info,html.js-reveal .reveal:not(.show) .strip img,html.js-reveal .reveal:not(.show) .review-card,html.js-reveal .reveal:not(.show) .gallery figure,html.js-reveal .reveal:not(.show) .review-hero{opacity:1!important;transform:none!important}}
+</style><script>/* Aktifkan animasi reveal hanya bila IntersectionObserver tersedia.
+   Timeout penyelamat: bila script utama gagal, cabut js-reveal agar
+   semua konten kembali terlihat (tidak ada section kosong). */
+(function(){try{
+if(!('IntersectionObserver' in window))return;
+if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+document.documentElement.classList.add('js-reveal');
+window.__revealRescue=setTimeout(function(){document.documentElement.classList.remove('js-reveal')},3000);
+}catch(e){document.documentElement.classList.remove('js-reveal')}})();</script>
+</head><body>
 <div class="label">CONTOH MOCKUP — DIBUAT ARRA DIGITAL</div>
 <header class="hero"><div class="wrap hero-grid"><div><div class="kicker">MIE AYAM · CIPULIR JAKARTA SELATAN</div><h1>Mie Ayam <em>Bang Edi</em></h1>
 <div class="head">Mie keriting kenyal, potongan ayam tebal melimpah — kedai legendaris langganan Kebayoran Lama.</div><p class="sub">Profil usaha, pilihan menu, jam buka, lokasi, dan tombol pesan WhatsApp dalam satu halaman yang cepat dibuka.</p>
@@ -128,4 +146,30 @@ h1 em{background:linear-gradient(90deg,#fcd34d,#ffe0a3,#fcd34d);background-size:
 <a class="btn wa" href="https://wa.me/6285187832067?text=DEMO">Chat WhatsApp Arra Digital 0851-8783-2067 — ketik DEMO</a></div></section>
 <footer>Contoh mockup oleh Arra Digital · arradigital.my.id</footer>
 <div class="sticky"><a style="background:#22c55e;color:#062b14" href="https://wa.me/6281294377327">Pesan WhatsApp</a><a style="background:#eee;color:#222" href="https://www.google.com/maps/search/?api=1&query=Mie+Ayam+Bang+Edi+Cipulir+Jl.+Cipulir+1+Jakarta+Selatan">Peta</a></div>
-<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");setTimeout(()=>e.target.classList.add("settled"),1500);io.unobserve(e.target)}},{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>io.observe(el))</script></body></html>
+<script>(function(){
+var els=[].slice.call(document.querySelectorAll('.reveal'));
+function show(el){if(!el.classList.contains('show')){el.classList.add('show');setTimeout(function(){el.classList.add('settled')},1500)}}
+function showAll(){els.forEach(show)}
+function inView(el){var r=el.getBoundingClientRect();var vh=window.innerHeight||document.documentElement.clientHeight;return r.top<vh*0.92&&r.bottom>0}
+try{
+  if(!document.documentElement.classList.contains('js-reveal')||!('IntersectionObserver' in window)){showAll();return}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){show(e.target);io.unobserve(e.target)}});
+  },{threshold:0.08,rootMargin:'0px 0px -4% 0px'});
+  els.forEach(function(el){if(inView(el)){show(el)}else{io.observe(el)}});
+  /* Script utama sehat: batalkan penyelamat kepala, pasang jaring pengaman
+     berkala yang menampilkan elemen yang sudah masuk viewport bila
+     observer tidak terpicu, dan tampilkan semua setelah 12 detik. */
+  if(window.__revealRescue){clearTimeout(window.__revealRescue)}
+  var ticks=0;
+  var guard=setInterval(function(){
+    ticks++;
+    els.forEach(function(el){if(!el.classList.contains('show')&&inView(el)){show(el);io.unobserve(el)}});
+    if(ticks>=24||els.every(function(el){return el.classList.contains('show')})){if(ticks>=24)showAll();clearInterval(guard)}
+  },500);
+  window.addEventListener('load',function(){els.forEach(function(el){if(inView(el))show(el)})});
+}catch(err){
+  document.documentElement.classList.remove('js-reveal');
+  showAll();
+}
+})();</script></body></html>
