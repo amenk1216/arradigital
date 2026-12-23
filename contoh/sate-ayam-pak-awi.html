@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contoh Mockup — Sate Ayam Pak Awi</title><meta name="description" content="Contoh mockup landing page Sate Ayam Pak Awi, Cipulir Jakarta Selatan. Dibuat Arra Digital.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#222;background:#faf5ee}
+.label{background:#111;color:#fff;text-align:center;font-size:12px;letter-spacing:.12em;padding:8px}
+.hero{background:radial-gradient(900px 500px at 85% -10%,#c2410c55,transparent),linear-gradient(150deg,#2b1206,#000000cc);color:#fff;padding:64px 22px 72px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-90px;bottom:-130px;width:320px;height:320px;border:2px solid #c2410c66;border-radius:50%}
+.hero:before{content:"";position:absolute;left:-120px;top:-160px;width:300px;height:300px;border:2px solid #fdba7433;border-radius:50%}
+.wrap{max-width:960px;margin:auto;position:relative;z-index:1}
+.kicker{color:#fdba74;letter-spacing:.28em;font-size:12px;font-weight:700}
+h1{font-family:Georgia,serif;font-size:clamp(40px,8vw,72px);line-height:1.02;margin:14px 0}
+h1 em{color:#fdba74;font-style:italic}
+.head{font-size:clamp(20px,3.4vw,30px);font-weight:700;max-width:640px}
+.sub{opacity:.88;max-width:600px;line-height:1.6}
+.btn{display:inline-block;padding:15px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:10px 8px 0 0}
+.gold{background:linear-gradient(90deg,#ea580c,#fdba74);color:#1a1206}.ghost{border:1px solid #ffffff88;color:#fff}
+.chips span{display:inline-block;border:1px solid #ffffff44;border-radius:999px;padding:7px 13px;margin:16px 6px 0 0;font-size:13px}
+section{padding:52px 22px}h2{font-family:Georgia,serif;font-size:clamp(28px,5vw,42px);margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.card{background:#fff;border-radius:20px;padding:24px;box-shadow:0 10px 30px #00000014;border-top:4px solid #c2410c}
+.num{color:#c2410c;font-weight:900;letter-spacing:.15em}.card p,.muted{color:#555;line-height:1.6}
+.dark{background:#2b1206;color:#fff}.dark .muted{color:#ddd}
+.price{font-size:clamp(40px,7vw,64px);font-weight:900;color:#ea580c}
+.wa{background:#22c55e;color:#062b14}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fffffff2;backdrop-filter:blur(8px);display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px #0002;z-index:2}
+.sticky a{flex:1;text-align:center;padding:14px;border-radius:14px;font-weight:800;text-decoration:none}
+footer{padding:28px 22px 110px;text-align:center;color:#666;font-size:13px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.hero-img{position:relative}.hero-img img{width:100%;height:520px;object-fit:cover;border-radius:32px;box-shadow:0 30px 70px #0008;border:4px solid #ffffff33}
+.hero-img figcaption,.img-note{position:absolute;left:16px;bottom:16px;background:#111c;color:#fff;font-size:12px;padding:7px 12px;border-radius:999px;letter-spacing:.06em}
+.badge-float{position:absolute;top:18px;right:-8px;background:linear-gradient(90deg,#ea580c,#fdba74);color:#1a1206;font-weight:900;padding:12px 18px;border-radius:16px;transform:rotate(3deg);box-shadow:0 14px 30px #0006}
+.menu-card{padding:0;overflow:hidden}.menu-card img{width:100%;height:210px;object-fit:cover;display:block;transition:transform .5s}.menu-card:hover img{transform:scale(1.06)}
+.menu-body{padding:22px}.img-wrap{position:relative;overflow:hidden}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.strip img{width:100%;height:190px;object-fit:cover;border-radius:20px}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr}.hero-img img{height:340px}.strip{grid-template-columns:1fr 1fr}.strip img{height:140px}}
+@media(max-width:640px){.btn{display:block;text-align:center}}
+.feature{display:grid;grid-template-columns:1.15fr .85fr;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px #0002;margin-top:24px}.feature .img-wrap img{width:100%;height:100%;min-height:360px;object-fit:cover;display:block}.best{position:absolute;top:18px;left:18px;background:#ea580c;color:#fff;font-weight:900;padding:10px 16px;border-radius:999px}.feature-body{padding:34px}.feature-body li{margin:10px 0;color:#555}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}.step{background:#fff;border-radius:22px;padding:26px;box-shadow:0 10px 30px #0001}.step b{font-size:42px;color:#ea580c}.info-band{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}.info{background:#fdba74;color:#2b1206;border-radius:22px;padding:26px}.info h3{margin-top:0}.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}@media(max-width:820px){.feature{grid-template-columns:1fr}.feature .img-wrap img{min-height:280px}}@media(max-width:640px){.sticky a:first-child{flex:2}.sticky a:last-child{flex:1}}
+/* Animasi halus profesional: hanya transform/opacity agar ringan di HP */
+.hero-img{overflow:hidden;border-radius:32px}
+.hero-img img{animation:heroZoom 16s ease-in-out infinite alternate;transform-origin:center;will-change:transform}
+@keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.075)}}
+.hero .kicker,.hero h1,.hero .head,.hero .sub,.hero .btn,.hero .chips{animation:heroRise .85s cubic-bezier(.22,1,.36,1) backwards}
+.hero h1{animation-delay:.12s}.hero .head{animation-delay:.28s}.hero .sub{animation-delay:.42s}.hero .btn{animation-delay:.56s}.hero .chips{animation-delay:.7s}
+@keyframes heroRise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+h1 em{background:linear-gradient(90deg,#fdba74,#ffe0a3,#fdba74);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:keywordShine 5s ease-in-out infinite}
+@keyframes keywordShine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.badge-float{animation:badgeFloat 3.6s ease-in-out infinite}
+@keyframes badgeFloat{0%,100%{transform:rotate(3deg) translateY(0) scale(1);box-shadow:0 14px 30px #0006}50%{transform:rotate(2deg) translateY(-5px) scale(1.025);box-shadow:0 20px 38px #0007}}
+.best{animation:bestPulse 3.2s ease-in-out infinite}
+@keyframes bestPulse{0%,100%{transform:scale(1);box-shadow:0 8px 22px #ea580c40}50%{transform:scale(1.045);box-shadow:0 12px 30px #ea580c66}}
+.btn.gold,.btn.wa,.sticky a:first-child{animation:ctaPulse 3.4s ease-in-out infinite}
+@keyframes ctaPulse{0%,100%{box-shadow:0 8px 22px #ea580c33}50%{box-shadow:0 12px 34px #22c55e55}}
+.btn{transition:transform .25s ease,box-shadow .25s ease}.btn:active{transform:scale(.98)}
+@media(hover:hover){.btn:hover{transform:translateY(-2px)}.card{transition:transform .35s ease,box-shadow .35s ease}.card:hover{transform:translateY(-5px);box-shadow:0 18px 42px #0000001f}}
+.reveal .card,.reveal .step,.reveal .info,.reveal .strip img{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.reveal.show .card,.reveal.show .step,.reveal.show .info,.reveal.show .strip img{opacity:1;transform:translateY(0)}
+.reveal.show .grid .card:nth-child(1),.reveal.show .steps .step:nth-child(1),.reveal.show .strip img:nth-child(1){transition-delay:.05s}
+.reveal.show .grid .card:nth-child(2),.reveal.show .steps .step:nth-child(2),.reveal.show .strip img:nth-child(2){transition-delay:.16s}
+.reveal.show .grid .card:nth-child(3),.reveal.show .steps .step:nth-child(3),.reveal.show .strip img:nth-child(3){transition-delay:.27s}
+.reveal.show .grid .card:nth-child(4){transition-delay:.38s}
+.reveal.show .grid .card:nth-child(5){transition-delay:.49s}
+.reveal.show .grid .card:nth-child(6){transition-delay:.6s}
+.reveal.show .info-band .info:nth-child(1){transition-delay:.38s}.reveal.show .info-band .info:nth-child(2){transition-delay:.49s}
+.menu-card .num,.step b{display:inline-block}
+.reveal.show .menu-card .num,.reveal.show .step b{animation:numberPop .65s cubic-bezier(.22,1.4,.36,1) both}
+.reveal.show .grid .menu-card:nth-child(2) .num,.reveal.show .steps .step:nth-child(2) b{animation-delay:.16s}
+.reveal.show .grid .menu-card:nth-child(3) .num,.reveal.show .steps .step:nth-child(3) b{animation-delay:.27s}
+.reveal.show .grid .menu-card:nth-child(4) .num{animation-delay:.38s}
+.reveal.show .grid .menu-card:nth-child(5) .num{animation-delay:.49s}
+.reveal.show .grid .menu-card:nth-child(6) .num{animation-delay:.6s}
+@keyframes numberPop{from{opacity:0;transform:translateY(10px) scale(.82)}to{opacity:1;transform:translateY(0) scale(1)}}
+.price{display:inline-block;animation:priceGlow 4s ease-in-out infinite}
+@keyframes priceGlow{0%,100%{transform:scale(1);text-shadow:0 0 0 #ea580c00}50%{transform:scale(1.018);text-shadow:0 8px 28px #ea580c40}}
+.feature .img-wrap img{transition:transform 1.2s ease}@media(hover:hover){.feature:hover .img-wrap img{transform:scale(1.045)}}
+@media(max-width:640px){.hero-img img{animation-duration:18s}@keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.045)}}.hero .kicker,.hero h1,.hero .head,.hero .sub,.hero .btn,.hero .chips{animation-duration:.7s}.reveal .card,.reveal .step,.reveal .info,.reveal .strip img{transform:translateY(20px)}}
+.reveal.settled .card,.reveal.settled .step,.reveal.settled .info,.reveal.settled .strip img{transition-delay:0s}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal,.reveal .card,.reveal .step,.reveal .info,.reveal .strip img{opacity:1!important;transform:none!important}.hero-img img{transform:none!important}h1 em{color:#fdba74;-webkit-text-fill-color:#fdba74}}
+</style></head><body>
+<div class="label">CONTOH MOCKUP — DIBUAT ARRA DIGITAL</div>
+<header class="hero"><div class="wrap hero-grid"><div><div class="kicker">SATE AYAM · CIPULIR JAKARTA SELATAN</div><h1>Sate Ayam <em>Pak Awi</em></h1>
+<div class="head">Sate ayam bumbu kacang gurih di gang Cipulir — langganan lama, rasa yang bikin balik lagi.</div><p class="sub">Profil usaha, pilihan menu, jam buka, lokasi, dan tombol pesan WhatsApp dalam satu halaman yang cepat dibuka.</p>
+<a class="btn gold" href="https://wa.me/6281806775551">Pesan via WhatsApp</a><a class="btn ghost" href="#menu">Lihat Menu</a>
+<div class="chips"><span>Jl. Kebon Mangga III No.1, Cipulir</span><span>Buka setiap hari 24 jam</span></div></div>
+<figure class="hero-img" style="margin:0"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Sate Ayam Pak Awi"><div class="badge-float">Gurih · Legendaris · 24 Jam</div><figcaption>Foto contoh ilustrasi — bukan foto asli usaha</figcaption></figure>
+</div></header>
+<section class="reveal"><div class="wrap"><h2>Kenapa halaman ini membantu</h2><div class="grid"><div class="card"><h3>Menu mudah dilihat</h3><p>Pelanggan tahu pilihan menunya sebelum datang atau pesan.</p></div><div class="card"><h3>Lokasi jelas</h3><p>Alamat dan tombol peta membantu pelanggan menemukan tempatnya.</p></div><div class="card"><h3>Pesan langsung</h3><p>Satu ketuk tombol WhatsApp, pelanggan langsung terhubung untuk pesan.</p></div></div></div></section>
+<section class="reveal"><div class="wrap"><h2>Paket unggulan</h2><p class="muted">Contoh tampilan paket. Isi dan harga resmi dilengkapi sesuai data usaha.</p><div class="feature"><div class="img-wrap"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Paket Sate Favorit"><span class="best">★ Paket Favorit</span><span class="img-note">Foto contoh ilustrasi</span></div><div class="feature-body"><div class="num">PAKET FAVORIT</div><h2>Paket Sate Favorit</h2><p class="muted">Satu paket lengkap sate ayam dengan pendampingnya, contoh tampilan untuk menu andalan.</p><ul><li>Sate ayam bumbu kacang</li><li>Lontong / nasi pendamping</li><li>Sambal dan acar segar</li><li>Minuman pendamping</li></ul><a class="btn gold" href="https://wa.me/6281806775551">Pesan Paket Ini</a></div></div></div></section>
+<section id="menu" class="reveal" style="padding-top:0"><div class="wrap"><h2>Menu pilihan</h2><p class="muted">Contoh tampilan dengan foto ilustrasi. Foto asli, menu, dan harga resmi dilengkapi sesuai data usaha.</p><div class="grid"><div class="card menu-card"><div class="img-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Sate Ayam"><span class="img-note">Foto contoh ilustrasi</span></div><div class="menu-body"><div class="num">01</div><h3>Sate Ayam</h3><p>Sate ayam bakar dengan bumbu kacang gurih.</p></div></div><div class="card menu-card"><div class="img-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Ayam Goreng"><span class="img-note">Foto contoh ilustrasi</span></div><div class="menu-body"><div class="num">02</div><h3>Ayam Goreng</h3><p>Ayam goreng gurih pendamping nasi hangat.</p></div></div><div class="card menu-card"><div class="img-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1544025162-d76694265947?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Nasi Ayam Kremes"><span class="img-note">Foto contoh ilustrasi</span></div><div class="menu-body"><div class="num">03</div><h3>Nasi Ayam Kremes</h3><p>Nasi hangat dengan ayam kremes renyah.</p></div></div><div class="card menu-card"><div class="img-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Menu Rumahan"><span class="img-note">Foto contoh ilustrasi</span></div><div class="menu-body"><div class="num">04</div><h3>Menu Rumahan</h3><p>Pilihan lauk rumahan berganti sesuai hari.</p></div></div><div class="card menu-card"><div class="img-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Minuman Segar"><span class="img-note">Foto contoh ilustrasi</span></div><div class="menu-body"><div class="num">05</div><h3>Minuman Segar</h3><p>Minuman dingin penyegar setelah makan.</p></div></div><div class="card menu-card"><div class="img-wrap"><img loading="lazy" src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=900&q=80&auto=format&fit=crop" alt="Foto contoh ilustrasi Camilan Pendamping"><span class="img-note">Foto contoh ilustrasi</span></div><div class="menu-body"><div class="num">06</div><h3>Camilan Pendamping</h3><p>Camilan ringan teman makan sate.</p></div></div></div></div></section>
+<section class="reveal" style="padding-top:0"><div class="wrap"><h2>Kenapa pelanggan balik lagi</h2><div class="grid"><div class="card"><h3>Bumbu kacang khas</h3><p>Racikan bumbu yang jadi alasan pelanggan setia kembali.</p></div><div class="card"><h3>Buka 24 jam</h3><p>Lapar tengah malam pun tetap bisa pesan.</p></div><div class="card"><h3>Pesan gampang</h3><p>Lihat menu, ketuk WhatsApp, langsung terhubung.</p></div></div></div></section>
+<section class="reveal" style="padding-top:0"><div class="wrap"><h2>Cara pesan</h2><div class="steps"><div class="step"><b>1</b><h3>Pilih menu</h3><p class="muted">Lihat paket dan menu pilihan di halaman ini.</p></div><div class="step"><b>2</b><h3>Chat WhatsApp</h3><p class="muted">Ketuk tombol pesan dan sampaikan pesanan Anda.</p></div><div class="step"><b>3</b><h3>Ambil / antar</h3><p class="muted">Sesuai kesepakatan dengan usaha saat memesan.</p></div></div>
+<div class="info-band"><div class="info"><h3>Jam buka</h3><p>Buka setiap hari 24 jam</p></div><div class="info"><h3>Area layanan</h3><p>Cipulir, Kebayoran Lama, Jakarta Selatan dan sekitarnya.</p></div></div></div></section>
+<section class="dark reveal"><div class="wrap"><h2>Kunjungi kami</h2><p class="muted">Jl. Kebon Mangga III No.1 RT.14/RW.2, Cipulir, Kebayoran Lama, Jakarta Selatan 12230<br>Buka setiap hari 24 jam</p>
+<a class="btn gold" href="https://wa.me/6281806775551">Pesan via WhatsApp</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Sate+Ayam+Pak+Awi+Jl.+Kebon+Mangga+III+No.1+Cipulir+Jakarta+Selatan">Lihat Lokasi di Peta</a></div></section>
+<section class="reveal"><div class="wrap"><div class="kicker" style="color:#c2410c">DIBUATKAN ARRA DIGITAL</div>
+<h2>Mau halaman seperti ini untuk usaha Anda?</h2><div class="price">Rp100 ribu</div>
+<p class="muted">Harga net khusus 5 UMKM pertama. Bayarnya setelah landing page jadi, bisa revisi sampai jadi, domain .my.id gratis tahun pertama, dibantu isi menu atau layanan pertama.</p>
+<a class="btn wa" href="https://wa.me/6285187832067?text=DEMO">Chat WhatsApp Arra Digital 0851-8783-2067 — ketik DEMO</a></div></section>
+<footer>Contoh mockup oleh Arra Digital · arradigital.my.id</footer>
+<div class="sticky"><a style="background:#22c55e;color:#062b14" href="https://wa.me/6281806775551">Pesan WhatsApp</a><a style="background:#eee;color:#222" href="https://www.google.com/maps/search/?api=1&query=Sate+Ayam+Pak+Awi+Jl.+Kebon+Mangga+III+No.1+Cipulir+Jakarta+Selatan">Peta</a></div>
+<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");setTimeout(()=>e.target.classList.add("settled"),1500);io.unobserve(e.target)}},{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>io.observe(el))</script></body></html>
