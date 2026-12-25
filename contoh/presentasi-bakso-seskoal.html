@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Presentasi Bakso Seskoal x Arra Digital</title>
+<meta name="description" content="Rencana landing page resmi dan merapikan GoFood, ShopeeFood, GrabFood untuk Bakso Seskoal. Presentasi Arra Digital — contoh dan rencana, bukan janji hasil.">
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{--bg:#140d09;--panel:#211510;--panel2:#2b1b12;--ink:#fff7ec;--muted:#e8d5bd;--gold:#f2b04a;--ember:#e4572e;--line:rgba(242,176,74,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow:hidden}
+.deck{position:relative;height:100dvh;width:100%}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:64px 22px 92px;opacity:0;pointer-events:none;transform:translateX(28px);transition:opacity .38s ease,transform .38s ease;overflow-y:auto;background:radial-gradient(90% 60% at 85% 0%,rgba(228,87,46,.30),transparent 60%),radial-gradient(80% 55% at 0% 100%,rgba(242,176,74,.18),transparent 60%),linear-gradient(160deg,#1d110a,#140d09 70%)}
+.slide.on{opacity:1;pointer-events:auto;transform:none}
+.wrap{max-width:760px;margin:0 auto;width:100%}
+.kicker{color:var(--gold);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;margin-bottom:14px}
+h1{font-size:clamp(2.3rem,9vw,4.4rem);line-height:1.05;font-weight:900}
+h2{font-size:clamp(1.8rem,7vw,3.1rem);line-height:1.12;font-weight:900;margin-bottom:16px}
+h2 .hl,h1 .hl{color:var(--gold)}
+.lead{font-size:clamp(1.05rem,4.4vw,1.35rem);line-height:1.55;color:var(--muted)}
+ul{list-style:none;margin-top:18px;display:grid;gap:12px}
+li{background:rgba(255,247,236,.055);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:clamp(1rem,4.2vw,1.2rem);line-height:1.45}
+li b{color:var(--gold)}
+a{color:#ffd98f;text-decoration:none;font-weight:700;word-break:break-word}
+a:active{text-decoration:underline}
+.tag{display:inline-block;background:rgba(242,176,74,.16);border:1px solid var(--line);color:var(--gold);border-radius:999px;padding:4px 12px;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.tag.live{background:rgba(80,200,120,.15);border-color:rgba(80,200,120,.4);color:#8fe6ae}
+.cards{display:grid;gap:12px;margin-top:18px}
+.card{background:linear-gradient(150deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:16px}
+.card h3{font-size:1.15rem;margin-bottom:6px}
+.card p{color:var(--muted);line-height:1.5;font-size:1rem}
+.price{display:grid;gap:12px;margin-top:18px}
+.step{background:linear-gradient(150deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.step .t{font-size:1.05rem;line-height:1.45}
+.step .t small{display:block;color:var(--muted);margin-top:4px}
+.step .n{font-size:clamp(1.5rem,6.5vw,2.2rem);font-weight:900;color:var(--gold);white-space:nowrap}
+.total{background:linear-gradient(120deg,var(--ember),#b23a17);border:none}
+.total .n{color:#fff}
+.note{margin-top:16px;color:var(--muted);font-size:.98rem;line-height:1.55}
+.bowl{width:150px;height:150px;margin:0 auto 22px;border-radius:50%;background:radial-gradient(circle at 50% 42%,#ffe9c4 0 26%,#f2b04a 27% 42%,#8a4b1d 43% 58%,#3a2113 59% 72%,#24150d 73%);box-shadow:0 24px 60px rgba(0,0,0,.55),inset 0 -14px 28px rgba(0,0,0,.45);position:relative}
+.bowl:before,.bowl:after{content:"";position:absolute;top:-34px;width:14px;height:44px;border-radius:50%;border:4px solid rgba(255,247,236,.0);border-top-color:rgba(255,247,236,.55);animation:steam 2.6s ease-in-out infinite}
+.bowl:before{left:42px}.bowl:after{right:42px;animation-delay:1.2s}
+@keyframes steam{0%{transform:translateY(8px);opacity:0}45%{opacity:.8}100%{transform:translateY(-12px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.bowl:before,.bowl:after{animation:none}.slide{transition:none}}
+.center{text-align:center}
+.hud{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;align-items:center;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(10,6,4,.88) 35%)}
+.btn{appearance:none;border:1px solid var(--line);background:rgba(33,21,16,.92);color:var(--ink);border-radius:999px;padding:12px 18px;font-size:1rem;font-weight:800;cursor:pointer;min-height:48px}
+.btn:active{background:var(--panel2)}
+.btn.main{background:linear-gradient(120deg,var(--ember),#b23a17);border:none;color:#fff;flex:1}
+.count{font-weight:800;color:var(--muted);min-width:64px;text-align:center}
+.bar{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--gold),var(--ember));z-index:6;transition:width .3s ease}
+.brand{position:fixed;top:14px;left:16px;right:16px;z-index:5;display:flex;justify-content:space-between;gap:10px;font-size:.78rem;color:var(--muted);pointer-events:none}
+.brand b{color:var(--gold);letter-spacing:.1em}
+.foot{position:fixed;bottom:76px;left:0;right:0;text-align:center;font-size:.75rem;color:rgba(232,213,189,.65);z-index:4;pointer-events:none;padding:0 16px}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="brand"><span><b>ARRA DIGITAL</b></span><span>Presentasi untuk Mas Iksan</span></div>
+
+<main class="deck" id="deck">
+
+<section class="slide"><div class="wrap center">
+<div class="bowl" aria-hidden="true"></div>
+<p class="kicker">Bakso Seskoal x Arra Digital</p>
+<h1>Warungnya sudah rame.<br><span class="hl">Etalase online-nya kita rapikan.</span></h1>
+<p class="lead" style="margin-top:16px">Satu link resmi, tiga aplikasi rapi, pesanan makin gampang.</p>
+<p class="note">Ilustrasi mangkuk bakso, bukan foto asli Bakso Seskoal.</p>
+</div></section>
+
+<section class="slide"><div class="wrap">
+<p class="kicker">Kondisi sekarang</p>
+<h2>Sudah viral dan rame, <span class="hl">tapi online belum rapi</span></h2>
+<ul>
+<li><b>GoFood, ShopeeFood, GrabFood sudah dibuat</b>, kata Mas Iksan sendiri belum rapi.</li>
+<li>Belum ada <b>satu link resmi</b> berisi menu, harga, jam, dan peta.</li>
+<li>Pelanggan baru masih harus <b>bertanya dan mencari sendiri</b>.</li>
+</ul>
+</div></section>
+
+<section class="slide"><div class="wrap">
+<p class="kicker">Masalahnya</p>
+<h2>Pembeli berhenti <span class="hl">di tengah jalan</span></h2>
+<ul>
+<li>Foto menu seadanya, nama menu membingungkan.</li>
+<li>Harga di aplikasi belum tentu <b>aman dari potongan</b>.</li>
+<li>Lokasi di belakang Seskoal sering ditanyakan.</li>
+<li>Menu habis tapi masih bisa dipesan, akhirnya dibatalkan.</li>
+</ul>
+</div></section>
+
+<section class="slide"><div class="wrap">
+<p class="kicker">Solusinya</p>
+<h2>Satu link resmi <span class="hl">untuk semuanya</span></h2>
+<ul>
+<li>Menu, harga, jam buka, dan <b>peta patokan</b> dalam satu halaman.</li>
+<li>Tombol <b>pesan WhatsApp</b> untuk pelanggan dekat.</li>
+<li>Tombol <b>GoFood, ShopeeFood, GrabFood</b> untuk pelanggan jauh.</li>
+<li>Link dipasang di bio, status WhatsApp, dan Google Maps.</li>
+</ul>
+</div></section>
+
+<section class="slide"><div class="wrap">
+<span class="tag live">Portofolio live</span>
+<h2>Yang sudah jalan, <span class="hl">bisa dibuka sekarang</span></h2>
+<div class="cards">
+<div class="card"><h3>Website Arra Digital</h3><p><a href="https://www.arradigital.my.id" target="_blank" rel="noopener">arradigital.my.id</a></p></div>
+<div class="card"><h3>Katalog grosir online</h3><p>Produk, video, foto seri, zoom. <a href="https://katalog.arsyilamode.my.id/" target="_blank" rel="noopener">katalog.arsyilamode.my.id</a></p></div>
+<div class="card"><h3>Website laundry dua cabang</h3><p>Halaman per cabang, harga, tombol WhatsApp. <a href="https://arra-laundry.netlify.app/" target="_blank" rel="noopener">arra-laundry.netlify.app</a></p></div>
+</div>
+</div></section>
+
+<section class="slide"><div class="wrap">
+<span class="tag">Portofolio contoh</span>
+<h2>Contoh hasil kerja, <span class="hl">bukan klien bayar</span></h2>
+<ul>
+<li><b>Contoh Bakso Seskoal</b> yang sudah Mas Iksan lihat: <a href="https://www.arradigital.my.id/contoh/bakso-seskoal.html" target="_blank" rel="noopener">arradigital.my.id/contoh/bakso-seskoal.html</a></li>
+<li>Contoh kuliner lain: sate, kopi, bakery.</li>
+<li>Contoh jasa: barbershop dengan tombol booking.</li>
+</ul>
+<p class="note">Semua contoh berlabel contoh mockup. Foto dan menu di contoh masih ilustrasi, nanti diganti data asli.</p>
+</div></section>
+
+<section class="slide"><div class="wrap">
+<p class="kicker">Rencana bangun</p>
+<h2>Lima tahap, <span class="hl">satu-satu beres</span></h2>
+<ul>
+<li><b>Tahap 1</b> — Landing page resmi Bakso Seskoal.</li>
+<li><b>Tahap 2</b> — Rapikan GoFood.</li>
+<li><b>Tahap 3</b> — Rapikan ShopeeFood.</li>
+<li><b>Tahap 4</b> — Rapikan GrabFood.</li>
+<li><b>Tahap 5</b> — Jalur WhatsApp langsung dan link resmi dipasang di mana-mana.</li>
+</ul>
+</div></section>
+
+<section class="slide"><div class="wrap">
+<p class="kicker">Isi landing page</p>
+<h2>Halaman resmi <span class="hl">Bakso Seskoal</span></h2>
+<ul>
+<li>Menu <b>urat, cingur, keju, mercon, telur</b> dengan foto asli dan harga.</li>
+<li>Jam buka dan <b>peta patokan belakang Seskoal</b>.</li>
+<li>Tombol pesan WhatsApp dan tiga aplikasi.</li>
+<li>Ulasan pelanggan apa adanya.</li>
+<li>Domain <b>.my.id gratis tahun pertama</b>, tampilan cepat di HP.</li>
+</ul>
+</div></section>
+
+<section class="slide"><div class="wrap">
+<p class="kicker">Panduan rapikan aplikasi 1</p>
+<h2>Etalase yang <span class="hl">enak dilihat</span></h2>
+<ul>
+<li><b>Audit dulu</b>, satu aplikasi satu waktu, dilihat sebagai pembeli.</li>
+<li><b>Foto asli terang</b>, sesuai isi menu, tidak tertukar.</li>
+<li><b>Nama menu jelas</b>, deskripsi singkat, pilihan level pedas rapi.</li>
+<li><b>Menu terlaris di atas</b>, menu habis dinonaktifkan.</li>
+</ul>
+</div></section>
+
+<section class="slide"><div class="wrap">
+<p class="kicker">Panduan rapikan aplikasi 2</p>
+<h2>Harga aman, <span class="hl">margin utuh</span></h2>
+<ul>
+<li>Harga aplikasi <b>dihitung dari potongan</b> tiap aplikasi, dicek dari akun merchant Mas Iksan.</li>
+<li>Promo hanya dari <b>margin yang sudah dihitung</b>, bukan asal diskon.</li>
+<li>Jam buka dan stok selalu benar, ulasan dibalas sopan.</li>
+<li>Pelanggan dekat diarahkan <b>WhatsApp harga warung</b>, tanpa potongan aplikasi.</li>
+</ul>
+</div></section>
+
+<section class="slide"><div class="wrap">
+<p class="kicker">Harga bertahap</p>
+<h2>Mulai ringan, <span class="hl">bayar setelah beres</span></h2>
+<div class="price">
+<div class="step"><div class="t"><b>Landing page resmi</b><small>Bayar setelah jadi dan cocok. Domain .my.id gratis tahun pertama, revisi sampai jadi.</small></div><div class="n">Rp59 ribu</div></div>
+<div class="step"><div class="t"><b>Rapikan 3 aplikasi</b><small>GoFood, ShopeeFood, GrabFood. Rp80 ribu per aplikasi, bayar setelah rapi.</small></div><div class="n">Rp240 ribu</div></div>
+<div class="step total"><div class="t"><b>Total semuanya</b><small style="color:#ffe3d3">Boleh mulai dari landing page dulu.</small></div><div class="n">Rp299 ribu</div></div>
+</div>
+</div></section>
+
+<section class="slide"><div class="wrap">
+<p class="kicker">Data yang dibutuhkan</p>
+<h2>Dari Mas Iksan, <span class="hl">sekali kirim</span></h2>
+<ul>
+<li>Menu lengkap, harga warung, harga aplikasi sekarang.</li>
+<li>Foto asli menu dan warung.</li>
+<li>Jam buka, hari libur, titik lokasi.</li>
+<li>Nomor WhatsApp pesanan.</li>
+<li>Link dan nama toko GoFood, ShopeeFood, GrabFood.</li>
+</ul>
+</div></section>
+
+<section class="slide"><div class="wrap center">
+<p class="kicker">Langkah mulai</p>
+<h2>Kirim data, kami kerjakan,<br><span class="hl">cek dan revisi, baru bayar</span></h2>
+<p class="lead" style="margin-top:16px">Mulai dari yang paling terasa dulu: landing page resmi Rp59 ribu.</p>
+<p class="note">Arra Digital — Website, Landing Page, Web App untuk UMKM.<br>WhatsApp <a href="https://wa.me/6285187832067" target="_blank" rel="noopener">0851-8783-2067</a></p>
+</div></section>
+
+</main>
+<p class="foot">Presentasi Arra Digital — contoh dan rencana, bukan janji hasil.</p>
+<nav class="hud">
+<button class="btn" id="prev" aria-label="Slide sebelumnya">‹</button>
+<div class="count" id="count">1 / 13</div>
+<button class="btn main" id="next">Berikutnya ›</button>
+<button class="btn" id="full" aria-label="Layar penuh">⛶</button>
+</nav>
+<script>
+(function(){
+var slides=[].slice.call(document.querySelectorAll('.slide')),i=0;
+var count=document.getElementById('count'),bar=document.getElementById('bar'),next=document.getElementById('next');
+function show(n){i=Math.max(0,Math.min(slides.length-1,n));slides.forEach(function(s,k){s.classList.toggle('on',k===i);if(k===i)s.scrollTop=0;});count.textContent=(i+1)+' / '+slides.length;bar.style.width=((i+1)/slides.length*100)+'%';next.textContent=i===slides.length-1?'Selesai':'Berikutnya ›';}
+document.getElementById('prev').addEventListener('click',function(){show(i-1);});
+next.addEventListener('click',function(){if(i<slides.length-1)show(i+1);});
+document.getElementById('full').addEventListener('click',function(){var d=document.documentElement;if(document.fullscreenElement){document.exitFullscreen();}else if(d.requestFullscreen){d.requestFullscreen();}});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();show(i+1);}if(e.key==='ArrowLeft')show(i-1);});
+var x0=null,y0=null;
+document.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY;},{passive:true});
+document.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)){show(i+(dx<0?1:-1));}x0=y0=null;},{passive:true});
+document.getElementById('deck').addEventListener('click',function(e){if(e.target.closest('a')||e.target.closest('button'))return;if(e.clientX>window.innerWidth*0.62)show(i+1);else if(e.clientX<window.innerWidth*0.25)show(i-1);});
+show(0);
+})();
+</script>
+</body>
+</html>
