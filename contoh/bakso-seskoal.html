@@ -74,6 +74,36 @@ footer{text-align:center;color:#6b4a2f;font-size:.85rem;padding:26px 16px 6px}
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
 .reveal.vis{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+.hero img.bg{animation:zoom 14s ease-in-out infinite alternate}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.09)}}
+.steam{position:absolute;left:50%;top:26px;transform:translateX(-50%);font-size:1.6rem;opacity:.85;animation:steamup 3s ease-in-out infinite}
+@keyframes steamup{0%,100%{transform:translate(-50%,4px)}50%{transform:translate(-50%,-6px)}}
+nav.mini{position:sticky;top:0;z-index:8;background:rgba(28,15,10,.94);display:flex;gap:6px;justify-content:center;padding:10px 8px;overflow-x:auto}
+nav.mini a{color:#ffe9c4;text-decoration:none;font-weight:800;font-size:.82rem;padding:7px 12px;border:1px solid rgba(242,176,74,.45);border-radius:99px;white-space:nowrap}
+.qty{display:none;align-items:center;gap:10px;margin-top:8px}
+.card.on .qty{display:flex}
+.qty .qbtn{width:34px;height:34px;border-radius:50%;background:var(--dark);color:#fff;font-size:1.1rem;font-weight:900;cursor:pointer;display:grid;place-items:center}
+.qty b{min-width:22px;text-align:center;font-size:1.05rem}
+.order{background:#fff;border:2px dashed var(--red);border-radius:20px;padding:18px;margin-top:16px}
+.order h3{text-transform:uppercase}
+.order ul{list-style:none;margin:10px 0}
+.order li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dotted #e5c9a3}
+.order textarea{width:100%;border:2px solid #f0ddc4;border-radius:12px;padding:10px;font:inherit;margin-top:8px}
+.mode{display:flex;gap:8px;margin-top:10px}
+.mode button{flex:1;padding:11px;border-radius:12px;border:2px solid #e5c9a3;background:#fff;font:inherit;font-weight:800;cursor:pointer}
+.mode button.on{background:var(--red);color:#fff;border-color:var(--red)}
+.sim{background:linear-gradient(150deg,#2b1b12,#1c0f0a);color:#fff7ec;border-radius:22px;padding:22px;text-align:center}
+.sim .num{font-size:3.4rem;font-weight:900;color:var(--gold);line-height:1}
+.sim button{background:var(--gold);border:none;border-radius:14px;padding:14px 22px;font:inherit;font-weight:900;cursor:pointer;margin-top:12px}
+.sim .lbl{display:inline-block;background:rgba(242,176,74,.2);border:1px solid var(--gold);color:#ffd98f;border-radius:99px;padding:3px 12px;font-size:.75rem;font-weight:800;letter-spacing:.06em}
+.appdetail{display:grid;gap:10px;margin-top:12px}
+.appdetail details{margin:0}
+.lb{position:fixed;inset:0;background:rgba(10,6,4,.92);display:none;place-items:center;z-index:20;padding:20px}
+.lb.open{display:grid}
+.lb img{max-height:82vh;border-radius:16px}
+.lb p{color:#ffe9c4;text-align:center;margin-top:10px}
+.share{display:block;width:100%;margin-top:14px;background:#fff;color:var(--dark);border:none;border-radius:14px;padding:14px;font:inherit;font-weight:900;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.hero img.bg,.steam{animation:none}}
 </style>
 </head>
 <body>
@@ -81,6 +111,7 @@ footer{text-align:center;color:#6b4a2f;font-size:.85rem;padding:26px 16px 6px}
 
 <header class="hero">
 <img class="bg" src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=1280&q=70&auto=format&fit=crop" alt="Semangkuk bakso kuah hangat — ilustrasi">
+<div class="steam" aria-hidden="true">♨️</div>
 <div class="in">
 <span class="ticket">NOMOR ANTREAN: VIRAL</span>
 <h1>Bakso <span>Seskoal</span></h1>
@@ -90,8 +121,9 @@ footer{text-align:center;color:#6b4a2f;font-size:.85rem;padding:26px 16px 6px}
 
 <div class="strip" aria-hidden="true"><div>Urat ✦ Cingur ✦ Keju ✦ Mercon ✦ Telur ✦ Urat ✦ Cingur ✦ Keju ✦ Mercon ✦ Telur ✦ Urat ✦ Cingur ✦ Keju ✦ Mercon ✦ Telur ✦ Urat ✦ Cingur ✦ Keju ✦ Mercon ✦ Telur ✦&nbsp;</div></div>
 
+<nav class="mini"><a href="#pesan">Pesan</a><a href="#menu-sec">Varian</a><a href="#aplikasi">Aplikasi</a><a href="#galeri">Galeri</a><a href="#faq">Tanya</a></nav>
 <main>
-<section class="reveal">
+<section class="reveal" id="pesan">
 <h2>Cara pesan <span>tanpa antre lama</span></h2>
 <p class="sub">Tiga langkah, pesananmu tersusun rapi ke WhatsApp.</p>
 <div class="step"><b class="n">1</b><div><b>Pilih varian bakso</b><br>Tap kartu menu andalan di bawah, boleh lebih dari satu.</div></div>
@@ -99,15 +131,15 @@ footer{text-align:center;color:#6b4a2f;font-size:.85rem;padding:26px 16px 6px}
 <div class="step"><b class="n">3</b><div><b>Kirim lewat WhatsApp</b><br>Ringkasan pesanan terkirim otomatis, tinggal tunggu balasan.</div></div>
 </section>
 
-<section class="reveal">
+<section class="reveal" id="menu-sec">
 <h2>Pilih <span>varianmu</span></h2>
 <p class="sub">Lima varian andalan Bakso Seskoal. Harga resmi tampil di versi resmi.</p>
 <div class="grid" id="menu">
-<button class="card" data-name="Bakso Urat"><img loading="lazy" src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=640&q=70&auto=format&fit=crop" alt="Bakso urat — ilustrasi"><div class="t"><h3>Bakso Urat</h3><p>Urat sapi terasa, kuah gurih hangat.</p><span class="cek">✓ Dipilih</span></div></button>
-<button class="card" data-name="Bakso Cingur"><img loading="lazy" src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=640&q=70&auto=format&fit=crop" alt="Bakso cingur — ilustrasi"><div class="t"><h3>Bakso Cingur</h3><p>Varian khas yang banyak dicari.</p><span class="cek">✓ Dipilih</span></div></button>
-<button class="card" data-name="Bakso Keju"><img loading="lazy" src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=640&q=70&auto=format&fit=crop" alt="Bakso keju — ilustrasi"><div class="t"><h3>Bakso Keju</h3><p>Lelehan keju di dalam bakso.</p><span class="cek">✓ Dipilih</span></div></button>
-<button class="card" data-name="Bakso Mercon"><img loading="lazy" src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=640&q=70&auto=format&fit=crop" alt="Bakso mercon pedas — ilustrasi"><div class="t"><h3>Bakso Mercon</h3><p>Pedas nampol untuk pencinta cabai.</p><span class="cek">✓ Dipilih</span></div></button>
-<button class="card" data-name="Bakso Telur"><img loading="lazy" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=640&q=70&auto=format&fit=crop" alt="Bakso telur — ilustrasi"><div class="t"><h3>Bakso Telur</h3><p>Telur utuh di dalam bakso besar.</p><span class="cek">✓ Dipilih</span></div></button>
+<button class="card" data-name="Bakso Urat"><img loading="lazy" src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=640&q=70&auto=format&fit=crop" alt="Bakso urat — ilustrasi"><div class="t"><h3>Bakso Urat</h3><p>Urat sapi terasa, kuah gurih hangat.</p><span class="cek">✓ Dipilih</span><span class="qty"><span class="qbtn minus" role="button" aria-label="Kurangi">−</span><b>1</b><span class="qbtn plus" role="button" aria-label="Tambah">+</span></span></div></button>
+<button class="card" data-name="Bakso Cingur"><img loading="lazy" src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=640&q=70&auto=format&fit=crop" alt="Bakso cingur — ilustrasi"><div class="t"><h3>Bakso Cingur</h3><p>Varian khas yang banyak dicari.</p><span class="cek">✓ Dipilih</span><span class="qty"><span class="qbtn minus" role="button" aria-label="Kurangi">−</span><b>1</b><span class="qbtn plus" role="button" aria-label="Tambah">+</span></span></div></button>
+<button class="card" data-name="Bakso Keju"><img loading="lazy" src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=640&q=70&auto=format&fit=crop" alt="Bakso keju — ilustrasi"><div class="t"><h3>Bakso Keju</h3><p>Lelehan keju di dalam bakso.</p><span class="cek">✓ Dipilih</span><span class="qty"><span class="qbtn minus" role="button" aria-label="Kurangi">−</span><b>1</b><span class="qbtn plus" role="button" aria-label="Tambah">+</span></span></div></button>
+<button class="card" data-name="Bakso Mercon"><img loading="lazy" src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=640&q=70&auto=format&fit=crop" alt="Bakso mercon pedas — ilustrasi"><div class="t"><h3>Bakso Mercon</h3><p>Pedas nampol untuk pencinta cabai.</p><span class="cek">✓ Dipilih</span><span class="qty"><span class="qbtn minus" role="button" aria-label="Kurangi">−</span><b>1</b><span class="qbtn plus" role="button" aria-label="Tambah">+</span></span></div></button>
+<button class="card" data-name="Bakso Telur"><img loading="lazy" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=640&q=70&auto=format&fit=crop" alt="Bakso telur — ilustrasi"><div class="t"><h3>Bakso Telur</h3><p>Telur utuh di dalam bakso besar.</p><span class="cek">✓ Dipilih</span><span class="qty"><span class="qbtn minus" role="button" aria-label="Kurangi">−</span><b>1</b><span class="qbtn plus" role="button" aria-label="Tambah">+</span></span></div></button>
 </div>
 
 <div class="spice">
@@ -123,6 +155,13 @@ footer{text-align:center;color:#6b4a2f;font-size:.85rem;padding:26px 16px 6px}
 <button class="chip">+ Pangsit</button><button class="chip">+ Tetelan</button><button class="chip">+ Mie</button><button class="chip">+ Bihun</button><button class="chip">Tanpa seledri</button><button class="chip">Tanpa bawang</button>
 </div>
 <p class="sub" style="margin-top:10px">Pilihan tambahan final mengikuti dapur Bakso Seskoal.</p>
+<div class="order">
+<h3>🧾 Ringkasan pesananmu</h3>
+<ul id="orderlist"><li><span>Belum ada varian dipilih</span><span>—</span></li></ul>
+<p id="ordermeta">Level pedas 3 · ambil di warung</p>
+<div class="mode" id="mode"><button type="button" class="on" data-m="Ambil di warung">🏃 Ambil di warung</button><button type="button" data-m="Makan di tempat">🍜 Makan di tempat</button></div>
+<textarea id="note" rows="2" placeholder="Catatan untuk warung (contoh: kuah dipisah, es teh satu)"></textarea>
+</div>
 </section>
 
 <section class="reveal">
@@ -135,7 +174,7 @@ footer{text-align:center;color:#6b4a2f;font-size:.85rem;padding:26px 16px 6px}
 </div>
 </section>
 
-<section class="reveal">
+<section class="reveal" id="aplikasi">
 <h2>Pesan lewat <span>aplikasi</span></h2>
 <p class="sub">Pelanggan jauh tetap bisa pesan. Di versi resmi, tombol ini langsung membuka toko Bakso Seskoal di tiap aplikasi.</p>
 <div class="apps">
@@ -144,55 +183,90 @@ footer{text-align:center;color:#6b4a2f;font-size:.85rem;padding:26px 16px 6px}
 <a class="app shopee" href="https://wa.me/6285187832067?text=Halo%20Arra%20Digital%2C%20contoh%20tombol%20ShopeeFood%20Bakso%20Seskoal" target="_blank" rel="noopener"><b>ShopeeFood</b><small>Contoh tombol — link toko resmi menyusul</small></a>
 </div>
 <p class="sub" style="margin-top:10px">Etalase ketiga aplikasi ini sekalian dirapikan: foto asli, nama menu jelas, menu terlaris di atas, harga aman dari potongan.</p>
+<div class="appdetail">
+<details><summary>🟢 GoFood — etalase rapi</summary><p>Foto asli terang, menu terlaris di atas, pilihan level pedas dan tambahan tersusun, jam buka dan stok selalu benar.</p></details>
+<details><summary>🟢 GrabFood — etalase rapi</summary><p>Nama menu jelas tanpa membingungkan, deskripsi singkat yang menjual, menu habis dinonaktifkan supaya tidak dibatalkan.</p></details>
+<details><summary>🟠 ShopeeFood — etalase rapi</summary><p>Promo hanya dari margin yang sudah dihitung, ulasan dibalas sopan, pelanggan jauh diarahkan ke satu link resmi.</p></details>
+</div>
 </section>
 
 <section class="reveal">
+<h2>Simulasi <span>antrean</span></h2>
+<p class="sub">Contoh fitur yang bisa dipasang di versi resmi.</p>
+<div class="sim">
+<span class="lbl">CONTOH SIMULASI — BUKAN DATA ANTREAN ASLI</span>
+<p style="margin-top:12px">Nomor antrean contohmu</p>
+<div class="num" id="qnum">—</div>
+<p id="qtext">Tap tombol untuk mencoba simulasi ambil nomor.</p>
+<button type="button" id="qbtn">Ambil nomor contoh</button>
+</div>
+</section>
+
+<section class="reveal" id="galeri">
 <h2>Suasana <span>warung</span></h2>
 <p class="sub">Foto ilustrasi — versi resmi memakai foto asli Bakso Seskoal.</p>
 <div class="gal">
 <figure><img loading="lazy" src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=640&q=70&auto=format&fit=crop" alt="Suasana warung bakso — ilustrasi"><figcaption>Ilustrasi</figcaption></figure>
 <figure><img loading="lazy" src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=640&q=70&auto=format&fit=crop" alt="Mangkuk bakso — ilustrasi"><figcaption>Ilustrasi</figcaption></figure>
+<figure><img loading="lazy" src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=640&q=70&auto=format&fit=crop" alt="Bakso mercon — ilustrasi"><figcaption>Ilustrasi</figcaption></figure>
+<figure><img loading="lazy" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=640&q=70&auto=format&fit=crop" alt="Suasana makan — ilustrasi"><figcaption>Ilustrasi</figcaption></figure>
 </div>
+<p class="sub" style="margin-top:8px">Tap foto untuk memperbesar.</p>
 </section>
 
-<section class="reveal">
+<section class="reveal" id="faq">
 <h2>Sering <span>ditanya</span></h2>
 <details><summary>Di mana persisnya Bakso Seskoal?</summary><p>Di belakang Seskoal, Cipulir. Di versi resmi ada titik peta dan patokan supaya pelanggan baru tidak nyasar.</p></details>
 <details><summary>Bisa pesan lewat aplikasi?</summary><p>Bisa, GoFood, ShopeeFood, dan GrabFood. Tombolnya tampil di versi resmi.</p></details>
 <details><summary>Level pedas paling tinggi berapa?</summary><p>Level 5 untuk yang berani. Varian mercon memang dibuat untuk pencinta pedas.</p></details>
+<details><summary>Bisa pesan dulu lewat WhatsApp?</summary><p>Bisa. Pilih varian, level pedas, dan tambahan di halaman ini, ringkasannya terkirim rapi ke WhatsApp warung.</p></details>
+<details><summary>Halaman ini resmi?</summary><p>Ini contoh mockup buatan Arra Digital. Versi resmi memakai foto, menu, jam, dan titik peta asli Bakso Seskoal.</p></details>
 </section>
 
 <section class="offer reveal">
 <p>Halaman resmi seperti ini untuk Bakso Seskoal</p>
-<p><s>Rp199 ribu</s></p>
-<p class="price">Rp59 ribu</p>
-<p>Pelanggan awal Arra Digital. Bayar setelah jadi dan cocok, revisi sampai jadi, domain .my.id gratis tahun pertama, dibantu isi 10 menu pertama.</p>
+<p class="price">Paket lengkap</p>
+<p>Landing page + rapikan GoFood, GrabFood, dan ShopeeFood. Harga dibahas saat ketemu. Revisi sampai jadi, domain .my.id gratis tahun pertama, dibantu isi 10 menu pertama.</p>
+<button type="button" class="share" id="share">🔗 Bagikan contoh halaman ini</button>
 </section>
 </main>
 
 <footer>Bakso Seskoal · Cipulir, Jakarta Selatan<br>Contoh mockup dibuat Arra Digital — bukan halaman resmi Bakso Seskoal.</footer>
 
+<div class="lb" id="lb"><div><img id="lbimg" alt="Foto diperbesar — ilustrasi"><p>Ilustrasi — tap di mana saja untuk menutup</p></div></div>
 <div class="bar">
 <div class="sum" id="sum">Pilih varian bakso dulu ya, lalu kirim pesananmu.</div>
 <a id="wa" href="https://wa.me/6285187832067?text=Halo%20Arra%20Digital%2C%20saya%20lihat%20contoh%20halaman%20Bakso%20Seskoal" target="_blank" rel="noopener">Pesan via WA</a>
 </div>
 
 <script>
-var picked={},level=3,extras={};
+var picked={},level=3,extras={},mode='Ambil di warung';
 var lvltext=["Level 0 — tanpa pedas, aman untuk anak","Level 1 — pedas tipis-tipis 🌶","Level 2 — pedas santai 🌶🌶","Level 3 — pedas nampol, masih nikmat 🌶🌶🌶","Level 4 — pedas serius, siapkan es teh 🌶🌶🌶🌶","Level 5 — mercon meledak, tanggung sendiri 🌶🌶🌶🌶🌶"];
 function render(){
   var names=Object.keys(picked),ex=Object.keys(extras);
   var sum=document.getElementById('sum'),wa=document.getElementById('wa');
-  if(!names.length){sum.textContent='Pilih varian bakso dulu ya, lalu kirim pesananmu.';
+  var list=document.getElementById('orderlist'),meta=document.getElementById('ordermeta');
+  var note=document.getElementById('note').value.trim();
+  meta.textContent='Level pedas '+level+' · '+mode.toLowerCase()+(ex.length?' · '+ex.join(', '):'');
+  if(!names.length){
+    list.innerHTML='<li><span>Belum ada varian dipilih</span><span>—</span></li>';
+    sum.textContent='Pilih varian bakso dulu ya, lalu kirim pesananmu.';
     wa.href='https://wa.me/6285187832067?text='+encodeURIComponent('Halo Arra Digital, saya lihat contoh halaman Bakso Seskoal');return;}
-  var txt=names.join(', ')+' · level pedas '+level+(ex.length?' · '+ex.join(', '):'');
+  list.innerHTML=names.map(function(n){return '<li><span>'+n+'</span><span>× '+picked[n]+'</span></li>';}).join('');
+  var items=names.map(function(n){return picked[n]+'x '+n;}).join(', ');
+  var txt=items+' · level pedas '+level+(ex.length?' · '+ex.join(', '):'')+' · '+mode+(note?' · Catatan: '+note:'');
   sum.textContent=txt;
-  wa.href='https://wa.me/6285187832067?text='+encodeURIComponent('Halo, contoh pesanan dari halaman Bakso Seskoal: '+txt);
+  wa.href='https://wa.me/6285187832067?text='+encodeURIComponent('Halo, contoh pesanan dari halaman Bakso Seskoal:\n'+items+'\nLevel pedas: '+level+(ex.length?'\nTambahan: '+ex.join(', '):'')+'\n'+mode+(note?'\nCatatan: '+note:''));
 }
-document.querySelectorAll('#menu .card').forEach(function(c){c.addEventListener('click',function(){
-  var n=c.getAttribute('data-name');
-  if(picked[n]){delete picked[n];c.classList.remove('on');}else{picked[n]=1;c.classList.add('on');}
-  render();});});
+document.querySelectorAll('#menu .card').forEach(function(c){
+  var n=c.getAttribute('data-name'),qb=c.querySelector('.qty b');
+  c.addEventListener('click',function(){
+    if(picked[n]){delete picked[n];c.classList.remove('on');qb.textContent='1';}
+    else{picked[n]=1;c.classList.add('on');qb.textContent='1';}
+    render();});
+  c.querySelector('.plus').addEventListener('click',function(e){e.stopPropagation();if(!picked[n]){picked[n]=1;c.classList.add('on');}else if(picked[n]<20){picked[n]++;}qb.textContent=picked[n];render();});
+  c.querySelector('.minus').addEventListener('click',function(e){e.stopPropagation();if(picked[n]>1){picked[n]--;}else{delete picked[n];c.classList.remove('on');}qb.textContent=picked[n]||1;render();});
+});
 document.querySelectorAll('#lvl button').forEach(function(b){b.addEventListener('click',function(){
   document.querySelectorAll('#lvl button').forEach(function(x){x.classList.remove('on');});
   b.classList.add('on');level=+b.getAttribute('data-l');
@@ -201,6 +275,24 @@ document.querySelectorAll('#extras .chip').forEach(function(c){c.addEventListene
   var n=c.textContent.trim();
   if(extras[n]){delete extras[n];c.classList.remove('on');}else{extras[n]=1;c.classList.add('on');}
   render();});});
+document.querySelectorAll('#mode button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('#mode button').forEach(function(x){x.classList.remove('on');});
+  b.classList.add('on');mode=b.getAttribute('data-m');render();});});
+document.getElementById('note').addEventListener('input',render);
+var q=0;
+document.getElementById('qbtn').addEventListener('click',function(){
+  q++;var num=String(q).padStart(2,'0');
+  document.getElementById('qnum').textContent='A-'+num;
+  document.getElementById('qtext').textContent='Contoh simulasi: nomor A-'+num+' tercatat. Di versi resmi, estimasi giliran tampil dari data antrean asli warung.';
+  this.textContent='Ambil nomor contoh berikutnya';});
+var lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg');
+document.querySelectorAll('.gal img').forEach(function(im){im.addEventListener('click',function(){lbimg.src=im.src;lb.classList.add('open');});});
+lb.addEventListener('click',function(){lb.classList.remove('open');});
+document.getElementById('share').addEventListener('click',function(){
+  var url='https://www.arradigital.my.id/contoh/bakso-seskoal.html',btn=this;
+  if(navigator.share){navigator.share({title:'Contoh halaman Bakso Seskoal',url:url}).catch(function(){});}
+  else if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){btn.textContent='✓ Link tersalin';});}
+});
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}});},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});}
 else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('vis');});}
