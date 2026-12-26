@@ -118,6 +118,16 @@ details p{margin-top:8px;color:#5d3d22}
 .offer .price{font-size:clamp(2.4rem,10vw,3.4rem);font-weight:950;letter-spacing:-.02em;background:linear-gradient(92deg,#ffe9b8,#fcbf49);-webkit-background-clip:text;background-clip:text;color:transparent;margin:6px 0}
 .share{display:block;width:100%;margin-top:18px;background:rgba(255,255,255,.96);color:var(--char);border:none;border-radius:16px;padding:15px;font:inherit;font-weight:950;cursor:pointer;transition:transform .3s var(--ease)}
 .share:hover{transform:translateY(-2px)}
+.mapcard{background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:14px;box-shadow:var(--shadow)}
+.mapframe{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#f3e3cb}
+.mapframe iframe{display:block;width:100%;height:340px;border:0}
+.mapbtns{display:flex;gap:11px;margin-top:14px;flex-wrap:wrap}
+.mapbtns a{flex:1;min-width:180px;text-align:center;text-decoration:none;font-weight:950;padding:15px 18px;border-radius:16px;transition:transform .3s var(--ease),box-shadow .3s}
+.mapbtns a:hover{transform:translateY(-3px)}
+.mapbtns a:active{transform:scale(.97)}
+.mapbtns .open{background:linear-gradient(92deg,var(--red),var(--orange));color:#fff;box-shadow:0 14px 28px rgba(217,4,41,.35)}
+.mapbtns .route{background:var(--char);color:#ffeeda;box-shadow:0 14px 28px rgba(23,16,12,.3)}
+.mapnote{color:#7a5233;font-size:.86rem;margin-top:12px;text-align:center}
 footer{text-align:center;color:#7a5233;font-size:.86rem;padding:30px 16px 8px}
 .bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:756px;margin:0 auto;background:rgba(23,16,12,.86);backdrop-filter:blur(18px) saturate(1.5);border:1px solid rgba(252,191,73,.35);color:#fff;padding:12px 12px 12px 18px;border-radius:24px;display:flex;gap:12px;align-items:center;z-index:9;box-shadow:0 24px 50px rgba(23,16,12,.45)}
 .bar .sum{flex:1;font-size:.88rem;line-height:1.38;font-weight:650}
@@ -150,7 +160,7 @@ footer{text-align:center;color:#7a5233;font-size:.86rem;padding:30px 16px 8px}
 
 <div class="strip" aria-hidden="true"><div>Urat ✦ Cingur ✦ Keju ✦ Mercon ✦ Telur ✦ Urat ✦ Cingur ✦ Keju ✦ Mercon ✦ Telur ✦ Urat ✦ Cingur ✦ Keju ✦ Mercon ✦ Telur ✦ Urat ✦ Cingur ✦ Keju ✦ Mercon ✦ Telur ✦&nbsp;</div></div>
 
-<nav class="mini"><a href="#pesan">Pesan</a><a href="#menu-sec">Varian</a><a href="#aplikasi">Aplikasi</a><a href="#galeri">Galeri</a><a href="#faq">Tanya</a></nav>
+<nav class="mini"><a href="#pesan">Pesan</a><a href="#menu-sec">Varian</a><a href="#lokasi">Lokasi</a><a href="#aplikasi">Aplikasi</a><a href="#galeri">Galeri</a><a href="#faq">Tanya</a></nav>
 <main>
 <section class="reveal" id="pesan">
 <h2>Cara pesan <span>tanpa antre lama</span></h2>
@@ -196,10 +206,23 @@ footer{text-align:center;color:#7a5233;font-size:.86rem;padding:30px 16px 8px}
 <section class="reveal">
 <h2>Jam &amp; <span>lokasi</span></h2>
 <div class="info">
-<div class="box"><h3>📍 Lokasi</h3><p>Belakang Seskoal, Cipulir, Jakarta Selatan. Titik peta persis tampil di versi resmi.</p></div>
+<div class="box"><h3>📍 Lokasi</h3><p>Belakang Seskoal, Cipulir, Jakarta Selatan. Petanya ada di bawah, tinggal tap petunjuk arah.</p></div>
 <div class="box"><h3>🕐 Jam buka</h3><p>Jam buka dan hari libur resmi tampil di versi resmi, lengkap dengan tanda buka/tutup otomatis.</p></div>
 <div class="box"><h3>🛵 Aplikasi</h3><p>Tombol GoFood, ShopeeFood, dan GrabFood tampil di versi resmi untuk pelanggan jauh.</p></div>
 <div class="box"><h3>💬 WhatsApp</h3><p>Pelanggan dekat pesan langsung lewat WhatsApp, harga warung tanpa potongan aplikasi.</p></div>
+</div>
+</section>
+
+<section class="reveal" id="lokasi">
+<h2>Lokasi &amp; <span>petunjuk arah</span></h2>
+<p class="sub">Patokannya belakang Seskoal, Cipulir, Jakarta Selatan. Tap petunjuk arah, Google Maps langsung mengantar sampai warung.</p>
+<div class="mapcard">
+<div class="mapframe"><iframe title="Peta Google Maps Bakso Seskoal Cipulir" src="https://maps.google.com/maps?q=Bakso+Seskoal+Cipulir&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+<div class="mapbtns">
+<a class="open" href="https://www.google.com/maps/search/?api=1&amp;query=Bakso+Seskoal+Cipulir+Jakarta" target="_blank" rel="noopener">📍 Buka di Google Maps</a>
+<a class="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bakso+Seskoal+Cipulir+Jakarta" target="_blank" rel="noopener">🧭 Petunjuk Arah</a>
+</div>
+<p class="mapnote">Titik persis dikonfirmasi owner saat versi resmi.</p>
 </div>
 </section>
 
@@ -245,7 +268,7 @@ footer{text-align:center;color:#7a5233;font-size:.86rem;padding:30px 16px 8px}
 
 <section class="reveal" id="faq">
 <h2>Sering <span>ditanya</span></h2>
-<details><summary>Di mana persisnya Bakso Seskoal?</summary><p>Di belakang Seskoal, Cipulir. Di versi resmi ada titik peta dan patokan supaya pelanggan baru tidak nyasar.</p></details>
+<details><summary>Di mana persisnya Bakso Seskoal?</summary><p>Di belakang Seskoal, Cipulir. Petanya ada di bagian Lokasi &amp; Petunjuk Arah di halaman ini, titik persisnya dikonfirmasi owner saat versi resmi.</p></details>
 <details><summary>Bisa pesan lewat aplikasi?</summary><p>Bisa, GoFood, ShopeeFood, dan GrabFood. Tombolnya tampil di versi resmi.</p></details>
 <details><summary>Level pedas paling tinggi berapa?</summary><p>Level 5 untuk yang berani. Varian mercon memang dibuat untuk pencinta pedas.</p></details>
 <details><summary>Bisa pesan dulu lewat WhatsApp?</summary><p>Bisa. Pilih varian, level pedas, dan tambahan di halaman ini, ringkasannya terkirim rapi ke WhatsApp warung.</p></details>
