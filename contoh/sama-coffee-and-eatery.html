@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAMA Coffee and Eatery Pondok Aren — Community Cafe di SAMASE Sports Club | Contoh Mockup Arra Digital</title>
+<meta name="description" content="Contoh mockup SAMA Coffee and Eatery, SAMASE Sports Club, Jl. Pd. Betung Raya No.134, Pondok Aren. Rating 4,9 dari 161 ulasan, buka 07.00–21.00. Dibuat Arra Digital.">
+<link rel="canonical" href="https://www.arradigital.my.id/contoh/sama-coffee-and-eatery.html">
+<meta property="og:title" content="SAMA Coffee and Eatery — Community Cafe Pondok Aren">
+<meta property="og:description" content="Ngopi, kerja, dan kumpul komunitas di dalam SAMASE Sports Club. Rating 4,9/161. Contoh mockup Arra Digital.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1200&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--pitch:#14532d;--pitch2:#0b3a1f;--line:#f5f7f2;--lime:#c8f169;--ink:#10231a;--paper:#f7f5ec;--amber:#f2b33d}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;padding-bottom:86px}
+img{max-width:100%;display:block}.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.topbar{background:var(--ink);color:#fff;text-align:center;font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.13em;padding:9px 12px;text-transform:uppercase}.topbar b{color:var(--lime)}
+/* HERO papan skor lapangan */
+.hero{background:linear-gradient(180deg,var(--pitch),var(--pitch2));color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:18px;border:2px solid rgba(255,255,255,.35);border-radius:4px;pointer-events:none}
+.hero:after{content:"";position:absolute;width:340px;height:340px;border:2px solid rgba(255,255,255,.3);border-radius:50%;right:-110px;top:50%;transform:translateY(-50%)}
+.hero-in{position:relative;z-index:1;padding:52px 18px 44px;max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
+.kicker{font-family:'Space Mono',monospace;letter-spacing:.22em;font-size:.72rem;text-transform:uppercase;color:var(--lime)}
+h1{font-size:clamp(2.6rem,7vw,4.8rem);font-weight:900;line-height:.98;letter-spacing:-.02em;margin:12px 0}
+h1 .sama{color:var(--lime)}
+.lead{color:#dfeadd;max-width:34rem}
+.score{display:flex;gap:12px;margin:22px 0;flex-wrap:wrap}
+.score div{background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:10px 16px;text-align:center}
+.score b{font-family:'Space Mono',monospace;font-size:1.5rem;display:block;color:var(--lime)}
+.score span{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#cfe3d2}
+.btn{display:inline-block;background:var(--lime);color:var(--ink);font-weight:800;padding:14px 24px;border-radius:999px;text-decoration:none}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6);margin-left:8px}
+.hero figure{border-radius:16px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.4);transform:rotate(1.5deg)}
+figcaption{font-size:.68rem;background:#fff;color:#555;padding:6px 10px}
+section{padding:54px 0}h2{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:900;letter-spacing:-.01em;margin-bottom:8px}
+.sub{color:#4c5a50;max-width:42rem;margin-bottom:26px}
+/* Jadwal pertandingan */
+.fixtures{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.fix{background:#fff;border:2px solid #e3e0d2;border-radius:12px;padding:16px;text-align:center}
+.fix b{display:block;font-family:'Space Mono',monospace}
+.fix.today{border-color:var(--pitch);background:#eef7e9;box-shadow:0 8px 20px rgba(20,83,45,.15)}
+.fix .tag{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pitch);font-weight:800}
+.note{font-size:.85rem;color:#6a7568;margin-top:12px}
+/* Pilih kebutuhan */
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.mode{background:#fff;border-radius:16px;padding:22px;border:2px solid transparent;cursor:pointer;transition:.2s}
+.mode:hover{transform:translateY(-3px)}
+.mode input{display:none}
+.mode:has(input:checked){border-color:var(--pitch);background:#eef7e9}
+.mode h3{font-size:1.15rem;margin-bottom:6px}.mode p{color:#55645a;font-size:.92rem}
+.mode .ic{font-size:1.7rem;display:block;margin-bottom:10px}
+.ticket{background:var(--ink);color:#fff;border-radius:16px;padding:24px;margin-top:20px;display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}
+.ticket b{color:var(--lime)}
+/* Galeri + ulasan */
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.gal figure{border-radius:14px;overflow:hidden;background:#fff}
+.review{background:#fff;border-left:6px solid var(--amber);border-radius:12px;padding:22px}
+.stars{color:var(--amber);letter-spacing:.2em}
+/* Panel Arra */
+.arra{background:var(--ink);color:#fff;border-radius:20px;padding:34px;display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center}
+.arra .price{font-size:clamp(2.2rem,6vw,3.4rem);font-weight:900;color:var(--lime)}
+.arra .was{text-decoration:line-through;color:#9db3a4}
+.arra ul{list-style:none;margin:14px 0}.arra li{padding:4px 0}.arra li:before{content:"✓ ";color:var(--lime);font-weight:800}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(16,35,26,.96);padding:12px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;z-index:9}
+.sticky span{color:#fff;font-size:.85rem}.sticky .btn{padding:12px 20px;white-space:nowrap}
+footer{padding:30px 0 10px;color:#6a7568;font-size:.85rem;text-align:center}
+@media(max-width:760px){.hero-in,.arra{grid-template-columns:1fr}.btn.ghost{margin:8px 0 0}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"SAMA Coffee and Eatery","address":"SAMASE Sports Club, Jl. Pd. Betung Raya No.134, Pondok Aren, Tangerang Selatan","telephone":"+6282321316771","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"161"}}</script>
+</head><body>
+<div class="topbar">Contoh Mockup — Dibuat <b>Arra Digital</b> · Bukan halaman resmi usaha ini</div>
+<header class="hero"><div class="hero-in">
+<div>
+<p class="kicker">Community Cafe · SAMASE Sports Club</p>
+<h1><span class="sama">SAMA</span> Coffee<br>and Eatery</h1>
+<p class="lead">Habis olahraga, lanjut ngopi. Kafe komunitas di dalam kompleks SAMASE Sports Club, Pondok Aren — buat santai, kerja, sampai kumpul bareng.</p>
+<div class="score">
+<div><b>4,9</b><span>Rating Google</span></div>
+<div><b>161</b><span>Ulasan</span></div>
+<div><b>07–21</b><span>Jam buka</span></div>
+</div>
+<a class="btn" href="#reservasi">Rencanakan Kunjungan</a>
+<a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=SAMA+Coffee+and+Eatery+SAMASE+Pondok+Aren" target="_blank" rel="noopener">Lihat Peta</a>
+</div>
+<figure><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1000&auto=format&fit=crop" alt="Suasana kafe"><figcaption>Foto ilustrasi suasana kafe — foto asli tempat menyusul dari pemilik.</figcaption></figure>
+</div></header>
+
+<section><div class="wrap">
+<h2>Jadwal Main Minggu Ini</h2>
+<p class="sub">Buka pagi sampai malam, enak buat sarapan habis latihan atau nongkrong sore. Hari ini ditandai otomatis.</p>
+<div class="fixtures" id="fixtures"></div>
+<p class="note">Jam dari listing publik: 07.00–21.00. Senin tidak tampil di sumber — konfirmasi hari tutup ke pengelola sebelum halaman resmi tayang.</p>
+</div></section>
+
+<section id="reservasi" style="background:#efece0"><div class="wrap">
+<h2>Mau Dipakai Buat Apa?</h2>
+<p class="sub">Pilih kebutuhanmu, ringkasannya langsung jadi pesan WhatsApp. Di halaman resmi, tombol ini mengarah ke nomor usaha.</p>
+<div class="modes" id="modes">
+<label class="mode"><input type="radio" name="mode" value="Ngopi santai habis olahraga" checked><span class="ic">☕</span><h3>Habis Olahraga</h3><p>Pendinginan sambil ngopi dan camilan ringan di dalam kompleks.</p></label>
+<label class="mode"><input type="radio" name="mode" value="Kerja / meeting santai"><span class="ic">💻</span><h3>Kerja &amp; Meeting</h3><p>Ruang kumpul yang juga dipakai buat kerja bersama dan pertemuan.</p></label>
+<label class="mode"><input type="radio" name="mode" value="Kumpul komunitas / acara"><span class="ic">👥</span><h3>Kumpul Komunitas</h3><p>Arisan, kelas anak, sampai acara komunitas pernah digelar di sini.</p></label>
+<label class="mode"><input type="radio" name="mode" value="Makan bareng keluarga"><span class="ic">🍽️</span><h3>Bareng Keluarga</h3><p>Kopi dan kuliner ringan buat semua umur, pagi sampai malam.</p></label>
+</div>
+<div class="ticket"><div>Rencana kamu: <b id="plan">Ngopi santai habis olahraga</b><br><small>SAMASE Sports Club, Jl. Pd. Betung Raya No.134, Pondok Aren · 0823-2131-6771 · IG @samacoffeeandeatery</small></div>
+<a class="btn" id="waPlan" href="#" target="_blank" rel="noopener">Kirim via WhatsApp</a></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Suasana &amp; Kata Pengunjung</h2>
+<p class="sub">Rating 4,9 dari 161 ulasan Google — tema yang sering muncul: tempatnya enak buat kumpul dan kerja santai.</p>
+<div class="gal">
+<figure><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop" alt="Kopi"><figcaption>Ilustrasi kopi</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=800&auto=format&fit=crop" alt="Kumpul di kafe"><figcaption>Ilustrasi suasana kumpul</figcaption></figure>
+<div class="review"><p class="stars">★★★★★</p><p><b>4,9 / 5 dari 161 ulasan.</b> Community cafe di dalam sports club — nilai jualnya bukan cuma kopi, tapi ruang kumpulnya. Halaman resmi bikin jadwal, menu, dan reservasi cukup satu link di bio IG.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap"><div class="arra">
+<div><p class="kicker">Contoh ini dibuat Arra Digital</p>
+<h2 style="color:#fff">Halaman Resmi Kayak Gini Buat Usahamu</h2>
+<ul><li>Menu, jam, peta, dan tombol WhatsApp dalam satu link</li><li>Domain .my.id gratis tahun pertama</li><li>Bayar setelah jadi dan cocok, revisi sampai jadi</li></ul>
+<p><span class="was">Rp199 ribu</span> <span class="price">Rp99 ribu</span></p></div>
+<div><a class="btn" style="width:100%;text-align:center" href="https://wa.me/6285187832067?text=Halo%20Arra%20Digital%2C%20saya%20mau%20DEMO%20contoh%20SAMA%20Coffee%20and%20Eatery.%20Tolong%20info%20promo%20Rp99%20ribu." target="_blank" rel="noopener">Chat WA 0851-8783-2067</a>
+<p style="color:#9db3a4;font-size:.85rem;margin-top:12px">Ketik DEMO, contoh usahamu dibuatkan dulu gratis.</p></div>
+</div></div></section>
+<footer>SAMA Coffee and Eatery — contoh mockup Arra Digital. Data publik per 27–28 Des 2026; menu &amp; harga resmi menyusul dari pemilik.</footer>
+<div class="sticky"><span><b>Contoh mockup</b> · mau yang kayak gini Rp99 ribu?</span><a class="btn" href="https://wa.me/6285187832067?text=Halo%20Arra%20Digital%2C%20saya%20mau%20DEMO%20contoh%20SAMA%20Coffee%20and%20Eatery." target="_blank" rel="noopener">DEMO Gratis</a></div>
+<script>
+(function(){
+var days=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'];
+var today=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Jakarta'})).getDay();
+var order=[1,2,3,4,5,6,0];
+document.getElementById('fixtures').innerHTML=order.map(function(d){
+var closed=(d===1);
+return '<div class="fix'+(d===today?' today':'')+'">'+(d===today?'<span class="tag">Hari ini</span>':'')+'<b>'+days[d]+'</b>'+(closed?'Konfirmasi<br>pengelola':'07.00–21.00')+'</div>';
+}).join('');
+function render(){
+var v=document.querySelector('input[name="mode"]:checked').value;
+document.getElementById('plan').textContent=v;
+document.getElementById('waPlan').href='https://wa.me/6285187832067?text='+encodeURIComponent('Halo Arra Digital, saya mau DEMO contoh SAMA Coffee and Eatery. Contoh rencana kunjungan: '+v+'.');
+}
+document.querySelectorAll('#modes input').forEach(function(i){i.addEventListener('change',render)});
+render();
+})();
+</script></body></html>
