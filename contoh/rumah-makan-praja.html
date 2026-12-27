@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rumah Makan Praja — Masakan Padang & Nusantara di Kebayoran Lama | Contoh Mockup Arra Digital</title>
+<meta name="description" content="Contoh mockup website Rumah Makan Praja, masakan Padang/Nusantara di Jl. Praja Dalam K No.70, Kebayoran Lama Selatan. Etalase lauk, nasi bungkus & pesanan kantor. Rating 4,6 dari 91 ulasan. Dibuat Arra Digital.">
+<link rel="canonical" href="https://www.arradigital.my.id/contoh/rumah-makan-praja.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rumah Makan Praja — Etalase Lauk Padang & Pesanan Kantor">
+<meta property="og:description" content="Contoh mockup Arra Digital: pilih lauk dari etalase, susun nasi bungkus / nasi kotak kantor, kirim ringkasannya.">
+<meta property="og:url" content="https://www.arradigital.my.id/contoh/rumah-makan-praja.html">
+<meta property="og:image" content="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=1200&q=80&auto=format&fit=crop">
+<meta name="theme-color" content="#5e1224">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --krem:#f7efe0; --krem2:#efe2c8; --kertas:#fffaf0;
+  --marun:#5e1224; --marun2:#7a1e2b; --emas:#c49a3f; --emas2:#e3c478;
+  --daun:#2e5b3e; --tinta:#2b1a12; --muted:#7a6650; --line:#e2d2ae;
+  --radius:18px; --shadow:0 18px 40px rgba(94,18,36,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--krem);color:var(--tinta);line-height:1.6;overflow-x:hidden;padding-bottom:84px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.serif{font-family:"Fraunces",Georgia,serif;line-height:1.08}
+
+/* songket diamond strip */
+.songket{height:14px;background:
+  repeating-linear-gradient(45deg,var(--emas) 0 8px,transparent 8px 16px),
+  repeating-linear-gradient(-45deg,var(--marun2) 0 8px,var(--marun) 8px 16px)}
+
+/* mockup label */
+.label-mockup{background:var(--marun);color:#ffe9b8;text-align:center;font-size:.78rem;font-weight:800;letter-spacing:.14em;padding:9px 14px;text-transform:uppercase}
+.label-mockup b{color:#fff}
+
+/* magazine masthead */
+.masthead{padding:26px 0 0;text-align:center}
+.issue-line{display:flex;justify-content:space-between;gap:12px;border-top:2px solid var(--tinta);border-bottom:1px solid var(--tinta);padding:7px 2px;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.masthead .kicker{margin-top:26px;color:var(--marun2);font-weight:800;letter-spacing:.34em;font-size:.78rem;text-transform:uppercase}
+.masthead h1{font-size:clamp(2.6rem,9vw,5.6rem);font-weight:900;color:var(--marun);margin:8px 0 4px}
+.masthead h1 em{font-style:italic;font-weight:600;color:var(--emas)}
+.masthead .dek{max-width:640px;margin:10px auto 0;color:#5c4632;font-size:1.02rem}
+.meta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px 0 0}
+.chip{display:inline-flex;align-items:center;gap:7px;background:var(--kertas);border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.86rem;font-weight:700;box-shadow:0 4px 14px rgba(94,18,36,.07)}
+.chip .star{color:var(--emas);font-size:1rem}
+.chip small{color:var(--muted);font-weight:600}
+
+/* hero cover */
+.cover{margin:28px auto 0;position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid var(--kertas);outline:1px solid var(--line)}
+.cover img{width:100%;height:clamp(280px,52vw,520px);object-fit:cover;object-position:78% 72%}
+.cover figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 22px 18px;background:linear-gradient(transparent,rgba(43,10,18,.88));color:#fdf3dd;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:end}
+.cover figcaption .big{font-family:"Fraunces",serif;font-size:clamp(1.3rem,4vw,2rem);font-weight:700;max-width:560px;line-height:1.15}
+.cover figcaption .ilustrasi{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.85;font-weight:700}
+
+/* editorial intro, drop cap + columns */
+.intro{padding:52px 0 8px;display:grid;grid-template-columns:1.5fr 1fr;gap:38px}
+.intro h2{font-size:clamp(1.7rem,4.5vw,2.5rem);color:var(--marun);margin-bottom:14px}
+.intro p{color:#4c3826;margin-bottom:12px}
+.intro p:first-of-type::first-letter{font-family:"Fraunces",serif;font-size:3.4em;font-weight:900;float:left;line-height:.82;padding:4px 10px 0 0;color:var(--marun2)}
+.factbox{background:var(--marun);color:#f7e8c9;border-radius:var(--radius);padding:24px;align-self:start;box-shadow:var(--shadow)}
+.factbox h3{color:var(--emas2);font-size:1.15rem;margin-bottom:12px}
+.factbox li{list-style:none;padding:9px 0;border-bottom:1px dashed rgba(227,196,120,.35);font-size:.94rem}
+.factbox li:last-child{border-bottom:0}
+.factbox b{color:#fff}
+
+/* section heads */
+.sec{padding:56px 0 0}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:8px}
+.sec-head .no{font-family:"Fraunces",serif;font-style:italic;color:var(--emas);font-size:1.4rem;font-weight:700}
+.sec-head h2{font-size:clamp(1.7rem,4.5vw,2.6rem);color:var(--marun)}
+.sec-sub{color:var(--muted);max-width:680px;margin-bottom:22px}
+.rule{border:0;border-top:2px solid var(--tinta);position:relative;margin-bottom:26px}
+.rule::after{content:"◆";position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--krem);padding:0 10px;color:var(--emas);font-size:.8rem}
+
+/* etalase + ticket layout */
+.etalase-grid{display:grid;grid-template-columns:1.65fr 1fr;gap:28px;align-items:start}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.filter{border:1.5px solid var(--marun2);background:transparent;color:var(--marun);font:inherit;font-weight:800;font-size:.84rem;padding:8px 16px;border-radius:999px;cursor:pointer;transition:.2s}
+.filter:hover{background:var(--krem2)}
+.filter.active{background:var(--marun);color:#ffe9b8;border-color:var(--marun)}
+.lauk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.lauk{position:relative;text-align:left;font:inherit;cursor:pointer;background:var(--kertas);border:1.5px solid var(--line);border-radius:16px;padding:18px 16px 15px;transition:transform .18s,border-color .18s,box-shadow .18s}
+.lauk:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(94,18,36,.13)}
+.lauk .ikon{font-size:1.7rem;line-height:1;display:block;margin-bottom:10px}
+.lauk .nama{font-family:"Fraunces",serif;font-weight:700;font-size:1.06rem;color:var(--marun);display:block;line-height:1.2}
+.lauk .ket{font-size:.8rem;color:var(--muted);display:block;margin-top:4px;line-height:1.45}
+.lauk .tambah{position:absolute;top:12px;right:12px;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--emas);color:var(--marun2);display:grid;place-items:center;font-weight:800;font-size:1rem;background:#fff;transition:.18s}
+.lauk.selected{border-color:var(--marun);background:linear-gradient(160deg,#fff6e3,#fbeed3);box-shadow:0 12px 26px rgba(94,18,36,.18)}
+.lauk.selected .tambah{background:var(--marun);color:#ffe9b8;border-color:var(--marun);transform:rotate(45deg)}
+.lauk.hidden{display:none}
+.etalase-note{font-size:.82rem;color:var(--muted);margin-top:14px}
+
+/* perforated order ticket */
+.ticket{position:sticky;top:18px;background:var(--kertas);border-radius:6px;box-shadow:var(--shadow);padding:26px 24px 24px;
+  -webkit-mask:radial-gradient(circle 9px at 0 62%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 62%,transparent 98%,#000) right/51% 100% no-repeat;
+          mask:radial-gradient(circle 9px at 0 62%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 62%,transparent 98%,#000) right/51% 100% no-repeat}
+.ticket h3{font-size:1.35rem;color:var(--marun);text-align:center}
+.ticket .sub{text-align:center;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:4px 0 16px}
+.mode{display:grid;grid-template-columns:1fr 1fr;background:var(--krem2);border-radius:999px;padding:4px;margin-bottom:18px}
+.mode button{font:inherit;font-weight:800;font-size:.86rem;border:0;background:transparent;color:var(--muted);padding:10px 6px;border-radius:999px;cursor:pointer;transition:.2s}
+.mode button.active{background:var(--marun);color:#ffe9b8;box-shadow:0 6px 14px rgba(94,18,36,.3)}
+.ticket label{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin:14px 0 6px}
+.pax{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.stepper{display:flex;align-items:center;gap:4px}
+.stepper button{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--marun2);background:#fff;color:var(--marun);font-size:1.2rem;font-weight:800;cursor:pointer;line-height:1}
+.stepper button:active{transform:scale(.93)}
+.stepper output{font-family:"Fraunces",serif;font-size:1.6rem;font-weight:900;color:var(--marun);min-width:56px;text-align:center}
+.pax .satuan{font-size:.86rem;color:var(--muted);font-weight:700}
+input[type=range]{width:100%;accent-color:var(--marun2);margin-top:8px}
+.ticket input[type=date],.ticket textarea{width:100%;font:inherit;font-size:.95rem;padding:11px 13px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--tinta)}
+.ticket textarea{resize:vertical;min-height:58px}
+.dash{border:0;border-top:2px dashed var(--line);margin:20px -24px 4px}
+.pilih-list{list-style:none;margin-top:8px}
+.pilih-list li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-bottom:1px dotted var(--line);font-weight:700;font-size:.94rem}
+.pilih-list .hapus{border:0;background:var(--krem2);color:var(--marun2);width:26px;height:26px;border-radius:50%;cursor:pointer;font-weight:800;flex:none}
+.pilih-kosong{color:var(--muted);font-size:.9rem;padding:10px 0;text-align:center}
+.ringkasan{background:var(--krem);border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-size:.88rem;white-space:pre-line;color:#4c3826;margin-top:14px}
+.btn-wa{display:flex;justify-content:center;align-items:center;gap:9px;background:var(--daun);color:#fff;font-weight:800;text-decoration:none;border-radius:999px;padding:15px 20px;margin-top:16px;box-shadow:0 12px 24px rgba(46,91,62,.32);transition:.2s;text-align:center}
+.btn-wa:hover{transform:translateY(-2px)}
+.ticket .mini{font-size:.76rem;color:var(--muted);text-align:center;margin-top:10px}
+
+/* gallery strip */
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.strip figure{border-radius:18px;overflow:hidden;border:5px solid var(--kertas);outline:1px solid var(--line);box-shadow:0 12px 26px rgba(94,18,36,.12);position:relative}
+.strip img{width:100%;height:230px;object-fit:cover;transition:transform .5s}
+.strip figure:hover img{transform:scale(1.06)}
+.strip figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 11px;background:linear-gradient(transparent,rgba(43,10,18,.85));color:#fdf3dd;font-size:.8rem;font-weight:700}
+
+/* maps */
+.maps-box{border-radius:22px;overflow:hidden;border:6px solid var(--kertas);outline:1px solid var(--line);box-shadow:var(--shadow)}
+.maps-box iframe{width:100%;height:360px;border:0;display:block}
+.maps-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;border-radius:999px;padding:13px 22px;transition:.2s}
+.btn-marun{background:var(--marun);color:#ffe9b8;box-shadow:0 12px 24px rgba(94,18,36,.3)}
+.btn-garis{border:1.5px solid var(--marun2);color:var(--marun);background:var(--kertas)}
+.btn:hover{transform:translateY(-2px)}
+.alamat{margin-top:16px;color:#4c3826}
+.alamat b{color:var(--marun)}
+
+/* promo arra */
+.promo{margin-top:60px;background:linear-gradient(140deg,var(--marun),var(--marun2) 60%,#8c2b3a);color:#f7e8c9;border-radius:26px;padding:40px 34px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.promo::before{content:"◆ ◆ ◆";position:absolute;right:22px;top:16px;color:rgba(227,196,120,.4);letter-spacing:.5em}
+.promo .tag{font-size:.76rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--emas2)}
+.promo h2{color:#fff;font-size:clamp(1.7rem,4.5vw,2.5rem);margin:10px 0 12px;max-width:640px}
+.promo p{max-width:620px;color:#f3dfba}
+.harga{display:flex;flex-wrap:wrap;align-items:baseline;gap:14px;margin:22px 0 6px}
+.harga .coret{text-decoration:line-through;opacity:.65;font-size:1.15rem;font-weight:700}
+.harga .now{font-family:"Fraunces",serif;font-size:clamp(2.2rem,6vw,3.2rem);font-weight:900;color:var(--emas2);line-height:1}
+.harga .sekali{font-weight:700}
+.promo ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:20px 0 26px}
+.promo li{background:rgba(255,250,240,.09);border:1px solid rgba(227,196,120,.35);border-radius:14px;padding:13px 16px;font-size:.92rem}
+.promo li b{color:#fff;display:block}
+.btn-emas{background:var(--emas);color:var(--marun);box-shadow:0 14px 28px rgba(0,0,0,.3)}
+
+/* faq */
+.faq details{background:var(--kertas);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:12px}
+.faq summary{font-family:"Fraunces",serif;font-weight:700;font-size:1.05rem;color:var(--marun);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--emas);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:#4c3826;margin-top:10px;font-size:.95rem}
+
+footer{margin-top:64px;background:var(--marun);color:#e9d5ac;text-align:center;padding:38px 20px 46px}
+footer .serif{font-size:1.5rem;color:#fff;font-weight:700}
+footer p{font-size:.88rem;margin-top:8px;opacity:.9}
+
+/* sticky cta */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,250,240,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.sticky-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:14px}
+.sticky-inner .info{flex:1;min-width:0}
+.sticky-inner .info b{display:block;color:var(--marun);font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sticky-inner .info span{font-size:.8rem;color:var(--muted)}
+.sticky-inner .btn-wa{margin:0;padding:13px 22px;flex:none}
+
+/* reveal: visible by default, JS enhances (fail-safe) */
+.js-anim .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js-anim .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js-anim .reveal{opacity:1;transform:none;transition:none}
+  *{transition:none!important}
+}
+@media (max-width:860px){
+  .intro,.etalase-grid{grid-template-columns:1fr}
+  .ticket{position:static}
+  .strip{grid-template-columns:1fr}
+  .strip img{height:210px}
+  .issue-line span:nth-child(2){display:none}
+  .sticky-inner .info span{display:none}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Rumah Makan Praja — Contoh Mockup Arra Digital","url":"https://www.arradigital.my.id/contoh/rumah-makan-praja.html","description":"Contoh mockup website Rumah Makan Praja, masakan Padang/Nusantara di Kebayoran Lama Selatan, dibuat Arra Digital."}
+</script>
+</head>
+<body>
+
+<div class="label-mockup">Contoh Mockup — Dibuat <b>Arra Digital</b> · Bukan situs resmi Rumah Makan Praja</div>
+<div class="songket" aria-hidden="true"></div>
+
+<header class="masthead wrap">
+  <div class="issue-line"><span>Kebayoran Lama Selatan</span><span>Masakan Padang · Nusantara</span><span>Nasi Bungkus &amp; Kantor</span></div>
+  <p class="kicker">Etalase Lauk · Pesanan Kantor</p>
+  <h1>Rumah Makan <em>Praja</em></h1>
+  <p class="dek">Lauknya banyak, etalasenya bersih, pilihannya tinggal tunjuk. Dari nasi bungkus buat makan siang sampai nasi kotak untuk satu kantor — semua mulai dari etalase yang sama.</p>
+  <div class="meta-row">
+    <span class="chip"><span class="star">★</span> 4,6 <small>dari 91 ulasan Google</small></span>
+    <span class="chip">🍛 Masakan Padang &amp; Nusantara</span>
+    <span class="chip">📍 Jl. Praja Dalam K No.70</span>
+    <span class="chip">🕐 Jam buka <small>dikonfirmasi owner</small></span>
+  </div>
+  <figure class="cover reveal">
+    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=1400&q=80&auto=format&fit=crop" alt="Ilustrasi masakan bersantan khas Padang" loading="eager">
+    <figcaption>
+      <span class="big">Rendang, gulai, sambal hijau — etalase penuh, perut tenang.</span>
+      <span class="ilustrasi">Foto ilustrasi · bukan foto asli warung</span>
+    </figcaption>
+  </figure>
+</header>
+
+<main class="wrap">
+
+  <section class="intro reveal">
+    <div>
+      <h2>Warung Padang yang rapi itu langka. Yang ini ratingnya bicara sendiri.</h2>
+      <p>Di kawasan Praja Dalam, Kebayoran Lama Selatan, Rumah Makan Praja dikenal lewat hal sederhana: pilihan lauknya banyak dan etalasenya bersih. Kombinasi yang bikin pelanggan kantor sekitar balik lagi — apalagi untuk urusan nasi bungkus dan pesanan rombongan.</p>
+      <p>Di halaman contoh ini, etalase itu kami pindahkan ke layar HP Anda. Pelanggan bisa menyusun sendiri isi nasi bungkusnya, atau memesan nasi kotak untuk kantor lengkap dengan jumlah pax dan tanggalnya — lalu ringkasannya terkirim rapi lewat WhatsApp. Tanpa antre menebak-nebak, tanpa salah catat.</p>
+      <p>Menu dan harga final di etalase digital ini nantinya diisi persis dari daftar owner. Yang Anda lihat sekarang adalah contoh tampilannya.</p>
+    </div>
+    <aside class="factbox">
+      <h3>Catatan Redaksi Dapur</h3>
+      <ul>
+        <li><b>Rating 4,6</b> dari 91 ulasan — angka asli, bukan karangan.</li>
+        <li><b>Lauk banyak &amp; bersih</b> — kesan yang paling sering disebut pelanggan.</li>
+        <li><b>Nasi bungkus</b> untuk makan siang cepat.</li>
+        <li><b>Pesanan kantor</b> — nasi kotak dalam jumlah pax.</li>
+        <li><b>Jam buka</b> dikonfirmasi langsung ke owner sebelum tampil.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <section class="sec" id="etalase">
+    <div class="sec-head reveal"><span class="no">No. 01</span><h2>Etalase Lauk</h2></div>
+    <hr class="rule">
+    <p class="sec-sub reveal">Ketuk lauk yang Anda mau — masuk ke tiket pesanan di samping. Contoh daftar lauk khas Padang/Nusantara; daftar &amp; harga resmi mengikuti owner.</p>
+
+    <div class="etalase-grid">
+      <div class="reveal">
+        <div class="filters" role="tablist" aria-label="Filter lauk">
+          <button class="filter active" data-filter="semua">Semua Lauk</button>
+          <button class="filter" data-filter="daging">Daging</button>
+          <button class="filter" data-filter="ayam">Ayam</button>
+          <button class="filter" data-filter="ikan-telur">Ikan &amp; Telur</button>
+          <button class="filter" data-filter="sayur-sambal">Sayur &amp; Sambal</button>
+        </div>
+        <div class="lauk-grid" id="laukGrid"></div>
+        <p class="etalase-note">Harga tidak ditampilkan di contoh ini — harga karangan tidak kami pasang. Di website jadi nanti, tiap lauk tampil dengan harga resmi dari owner.</p>
+      </div>
+
+      <aside class="ticket reveal" aria-label="Tiket pesanan contoh">
+        <h3>Tiket Pesanan</h3>
+        <p class="sub">Rumah Makan Praja · Contoh</p>
+        <div class="mode" role="tablist" aria-label="Jenis pesanan">
+          <button id="modeBungkus" class="active" type="button">🍱 Nasi Bungkus</button>
+          <button id="modeKotak" type="button">🏢 Nasi Kotak Kantor</button>
+        </div>
+
+        <label id="paxLabel" for="paxRange">Jumlah porsi</label>
+        <div class="pax">
+          <div class="stepper">
+            <button type="button" id="paxMinus" aria-label="Kurangi">−</button>
+            <output id="paxOut" for="paxRange">2</output>
+            <button type="button" id="paxPlus" aria-label="Tambah">+</button>
+          </div>
+          <span class="satuan" id="paxSatuan">porsi</span>
+        </div>
+        <input type="range" id="paxRange" min="1" max="200" value="2" aria-label="Geser jumlah">
+
+        <label for="tgl">Tanggal pesan / ambil</label>
+        <input type="date" id="tgl">
+
+        <label for="catatan">Catatan (opsional)</label>
+        <textarea id="catatan" placeholder="Mis. sambal dipisah, nasi setengah, antar ke kantor jam 12…"></textarea>
+
+        <hr class="dash">
+        <label>Lauk pilihan Anda</label>
+        <ul class="pilih-list" id="pilihList"></ul>
+        <p class="pilih-kosong" id="pilihKosong">Belum ada lauk dipilih.<br>Ketuk lauk di etalase untuk mulai menyusun.</p>
+
+        <div class="ringkasan" id="ringkasan" aria-live="polite"></div>
+        <a class="btn-wa" id="btnKirim" href="#" target="_blank" rel="noopener">💬 Kirim Ringkasan Contoh via WA</a>
+        <p class="mini">Contoh alur: di website jadi, ringkasan ini terkirim ke WhatsApp resmi warung. Di mockup ini tombolnya menuju Arra Digital.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head reveal"><span class="no">No. 02</span><h2>Dari Dapur ke Meja</h2></div>
+    <hr class="rule">
+    <div class="strip reveal">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=80&auto=format&fit=crop" alt="Ilustrasi aneka lauk dalam piring-piring kecil" loading="lazy">
+        <figcaption>Aneka lauk, tinggal tunjuk · foto ilustrasi</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900&q=80&auto=format&fit=crop" alt="Ilustrasi nasi berbumbu dalam wajan" loading="lazy">
+        <figcaption>Nasi hangat berbumbu · foto ilustrasi</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=900&q=80&auto=format&fit=crop" alt="Ilustrasi nasi dengan ayam berbumbu" loading="lazy">
+        <figcaption>Ayam berbumbu rempah · foto ilustrasi</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec" id="lokasi">
+    <div class="sec-head reveal"><span class="no">No. 03</span><h2>Mampir ke Praja Dalam</h2></div>
+    <hr class="rule">
+    <div class="maps-box reveal">
+      <iframe title="Peta Rumah Makan Praja" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Rumah%20Makan%20Praja%20Praja%20Dalam%20Kebayoran%20Lama&output=embed"></iframe>
+    </div>
+    <p class="alamat reveal"><b>Rumah Makan Praja</b> — Jl. Praja Dalam K No.70, Kebayoran Lama Selatan, Jakarta Selatan.<br>
+    Jam buka dikonfirmasi owner sebelum ditampilkan. Titik persis di peta juga dikonfirmasi owner agar tidak meleset satu gang pun.</p>
+    <div class="maps-actions reveal">
+      <a class="btn btn-marun" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rumah+Makan+Praja+Praja+Dalam+Kebayoran+Lama">📍 Buka di Google Maps</a>
+      <a class="btn btn-garis" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Rumah+Makan+Praja+Praja+Dalam+Kebayoran+Lama">🧭 Petunjuk Arah</a>
+    </div>
+  </section>
+
+  <section class="promo reveal" id="promo">
+    <p class="tag">Untuk Owner Rumah Makan Praja</p>
+    <h2>Website seperti ini bisa jadi milik warung Anda.</h2>
+    <p>Etalase lauk digital, tiket pesanan nasi bungkus &amp; nasi kotak kantor, peta lokasi, dan tombol WhatsApp resmi — dalam satu halaman yang ringan dibuka dari HP pelanggan.</p>
+    <div class="harga">
+      <span class="coret">Rp199 ribu</span>
+      <span class="now">Rp99 ribu</span>
+      <span class="sekali">sekali bayar</span>
+    </div>
+    <p><b style="color:#fff">Bayar setelah landing page jadi</b> — revisi sampai jadi. Domain atas nama usaha setelah pembayaran.</p>
+    <ul>
+      <li><b>Etalase lauk interaktif</b>Menu &amp; harga resmi dari owner, pelanggan menyusun sendiri.</li>
+      <li><b>Pesanan kantor rapi</b>Jumlah pax + tanggal masuk sebagai ringkasan WA.</li>
+      <li><b>Mudah ditemukan</b>Struktur SEO lokal + peta &amp; petunjuk arah.</li>
+      <li><b>Ringan di HP</b>Dibuka cepat, tombol pesan selalu terlihat.</li>
+    </ul>
+    <a class="btn btn-emas" target="_blank" rel="noopener" href="https://wa.me/6285187832067?text=DEMO%20contoh%20Rumah%20Makan%20Praja%20%E2%80%94%20saya%20mau%20website%20seperti%20ini%20Rp99%20ribu">💬 Chat Arra Digital — DEMO Rumah Makan Praja</a>
+  </section>
+
+  <section class="sec faq" id="faq">
+    <div class="sec-head reveal"><span class="no">No. 04</span><h2>Sering Ditanyakan</h2></div>
+    <hr class="rule">
+    <details class="reveal">
+      <summary>Apakah ini website resmi Rumah Makan Praja?</summary>
+      <p>Belum. Ini contoh mockup yang dibuat Arra Digital untuk menunjukkan seperti apa website Rumah Makan Praja bisa tampil. Foto yang dipakai adalah foto ilustrasi, bukan foto asli warung.</p>
+    </details>
+    <details class="reveal">
+      <summary>Kenapa harga lauk tidak ditampilkan?</summary>
+      <p>Karena kami tidak mengarang harga usaha orang. Di website jadi nanti, daftar lauk dan harganya diisi persis dari daftar resmi owner.</p>
+    </details>
+    <details class="reveal">
+      <summary>Bisa pesan nasi kotak untuk kantor?</summary>
+      <p>Rumah Makan Praja melayani nasi bungkus dan pesanan kantor. Di contoh ini Anda bisa mencoba menyusunnya: pilih mode Nasi Kotak Kantor, atur jumlah pax dan tanggal, lalu lihat ringkasannya. Di website jadi, ringkasan itu terkirim ke WhatsApp resmi warung.</p>
+    </details>
+    <details class="reveal">
+      <summary>Jam bukanya jam berapa?</summary>
+      <p>Jam buka kami konfirmasi langsung ke owner sebelum ditampilkan, supaya tidak ada pelanggan datang saat warung tutup. Alamatnya di Jl. Praja Dalam K No.70, Kebayoran Lama Selatan.</p>
+    </details>
+    <details class="reveal">
+      <summary>Berapa biaya membuat website seperti ini?</summary>
+      <p>Promo Rp99 ribu dari Rp199 ribu, sekali bayar, dan bayar setelah landing page jadi — revisi sampai jadi. Chat Arra Digital di 0851-8783-2067 dengan teks DEMO contoh Rumah Makan Praja.</p>
+    </details>
+  </section>
+
+</main>
+
+<footer>
+  <p class="serif">Rumah Makan Praja</p>
+  <p>Jl. Praja Dalam K No.70, Kebayoran Lama Selatan · Rating 4,6 dari 91 ulasan</p>
+  <p>Contoh mockup dibuat Arra Digital · Foto ilustrasi dari Unsplash · Data menu, harga, jam &amp; titik peta final dikonfirmasi owner</p>
+</footer>
+
+<div class="sticky-cta">
+  <div class="sticky-inner">
+    <div class="info">
+      <b id="stickyInfo">Rumah Makan Praja — contoh mockup</b>
+      <span>Website seperti ini Rp99 ribu, bayar setelah jadi</span>
+    </div>
+    <a class="btn-wa" target="_blank" rel="noopener" href="https://wa.me/6285187832067?text=DEMO%20contoh%20Rumah%20Makan%20Praja%20%E2%80%94%20saya%20mau%20website%20seperti%20ini%20Rp99%20ribu">💬 DEMO via WA</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var WA_ARRA = "6285187832067";
+
+  var LAUK = [
+    {nama:"Rendang Sapi", ikon:"🥩", kat:"daging", ket:"Dimasak lama sampai bumbu meresap"},
+    {nama:"Dendeng Balado", ikon:"🌶️", kat:"daging", ket:"Tipis, kering, sambal merah menyala"},
+    {nama:"Gulai Tunjang", ikon:"🍲", kat:"daging", ket:"Kikil empuk kuah santan gurih"},
+    {nama:"Ayam Pop", ikon:"🍗", kat:"ayam", ket:"Putih lembut, sambal khas pendamping"},
+    {nama:"Ayam Bakar", ikon:"🔥", kat:"ayam", ket:"Dibakar, bumbu meresap sampai tulang"},
+    {nama:"Gulai Ayam", ikon:"🍛", kat:"ayam", ket:"Kuah kuning santan, rempah wangi"},
+    {nama:"Ikan Balado", ikon:"🐟", kat:"ikan-telur", ket:"Sambal merah, pedasnya nendang"},
+    {nama:"Telur Balado", ikon:"🥚", kat:"ikan-telur", ket:"Klasik warung Padang, selalu habis"},
+    {nama:"Perkedel Kentang", ikon:"🥔", kat:"ikan-telur", ket:"Lembut di dalam, gurih di luar"},
+    {nama:"Sayur Singkong", ikon:"🥬", kat:"sayur-sambal", ket:"Daun singkong rebus pendamping wajib"},
+    {nama:"Gulai Nangka", ikon:"🍈", kat:"sayur-sambal", ket:"Kuah santan, nangka muda empuk"},
+    {nama:"Sambal Hijau", ikon:"🫑", kat:"sayur-sambal", ket:"Lado mudo, segar dan pedas"},
+    {nama:"Sambal Merah", ikon:"🌶️", kat:"sayur-sambal", ket:"Lado merah untuk yang berani"},
+    {nama:"Kerupuk Kulit", ikon:"🍘", kat:"sayur-sambal", ket:"Disiram kuah gulai, makin nikmat"}
+  ];
+
+  var grid = document.getElementById("laukGrid");
+  var dipilih = []; // array nama
+  var mode = "bungkus"; // bungkus | kotak
+
+  LAUK.forEach(function(item){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "lauk";
+    b.dataset.kat = item.kat;
+    b.dataset.nama = item.nama;
+    b.setAttribute("aria-pressed","false");
+    b.innerHTML = '<span class="tambah" aria-hidden="true">+</span>' +
+      '<span class="ikon" aria-hidden="true">' + item.ikon + '</span>' +
+      '<span class="nama">' + item.nama + '</span>' +
+      '<span class="ket">' + item.ket + '</span>';
+    b.addEventListener("click", function(){ toggleLauk(item.nama, b); });
+    grid.appendChild(b);
+  });
+
+  function toggleLauk(nama, btn){
+    var i = dipilih.indexOf(nama);
+    if(i >= 0){ dipilih.splice(i,1); btn.classList.remove("selected"); btn.setAttribute("aria-pressed","false"); }
+    else { dipilih.push(nama); btn.classList.add("selected"); btn.setAttribute("aria-pressed","true"); }
+    render();
+  }
+
+  // filters
+  var filters = document.querySelectorAll(".filter");
+  filters.forEach(function(f){
+    f.addEventListener("click", function(){
+      filters.forEach(function(x){ x.classList.remove("active"); });
+      f.classList.add("active");
+      var kat = f.dataset.filter;
+      grid.querySelectorAll(".lauk").forEach(function(card){
+        card.classList.toggle("hidden", kat !== "semua" && card.dataset.kat !== kat);
+      });
+    });
+  });
+
+  // mode
+  var btnBungkus = document.getElementById("modeBungkus");
+  var btnKotak = document.getElementById("modeKotak");
+  var paxLabel = document.getElementById("paxLabel");
+  var paxSatuan = document.getElementById("paxSatuan");
+  var paxRange = document.getElementById("paxRange");
+  var paxOut = document.getElementById("paxOut");
+
+  function setMode(m){
+    mode = m;
+    btnBungkus.classList.toggle("active", m === "bungkus");
+    btnKotak.classList.toggle("active", m === "kotak");
+    if(m === "kotak"){
+      paxLabel.textContent = "Jumlah pax kantor";
+      paxSatuan.textContent = "pax / kotak";
+      if(+paxRange.value < 10) paxRange.value = 25;
+    } else {
+      paxLabel.textContent = "Jumlah porsi";
+      paxSatuan.textContent = "porsi";
+      if(+paxRange.value > 50) paxRange.value = 2;
+    }
+    render();
+  }
+  btnBungkus.addEventListener("click", function(){ setMode("bungkus"); });
+  btnKotak.addEventListener("click", function(){ setMode("kotak"); });
+
+  // pax stepper + slider
+  function setPax(v){
+    v = Math.max(1, Math.min(200, v));
+    paxRange.value = v;
+    render();
+  }
+  document.getElementById("paxMinus").addEventListener("click", function(){ setPax(+paxRange.value - 1); });
+  document.getElementById("paxPlus").addEventListener("click", function(){ setPax(+paxRange.value + 1); });
+  paxRange.addEventListener("input", render);
+
+  // date: min today
+  var tgl = document.getElementById("tgl");
+  var now = new Date();
+  var iso = now.getFullYear() + "-" + String(now.getMonth()+1).padStart(2,"0") + "-" + String(now.getDate()).padStart(2,"0");
+  tgl.min = iso;
+  tgl.value = iso;
+  tgl.addEventListener("change", render);
+  document.getElementById("catatan").addEventListener("input", render);
+
+  var pilihList = document.getElementById("pilihList");
+  var pilihKosong = document.getElementById("pilihKosong");
+  var ringkasan = document.getElementById("ringkasan");
+  var btnKirim = document.getElementById("btnKirim");
+  var stickyInfo = document.getElementById("stickyInfo");
+
+  function formatTanggal(v){
+    if(!v) return "belum dipilih";
+    var d = new Date(v + "T00:00:00");
+    return d.toLocaleDateString("id-ID", {weekday:"long", day:"numeric", month:"long", year:"numeric"});
+  }
+
+  function render(){
+    var pax = +paxRange.value;
+    paxOut.textContent = pax;
+
+    pilihList.innerHTML = "";
+    dipilih.forEach(function(nama){
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = nama;
+      var x = document.createElement("button");
+      x.type = "button"; x.className = "hapus"; x.textContent = "×";
+      x.setAttribute("aria-label", "Hapus " + nama);
+      x.addEventListener("click", function(){
+        var card = grid.querySelector('[data-nama="' + nama + '"]');
+        if(card) toggleLauk(nama, card);
+      });
+      li.appendChild(span); li.appendChild(x);
+      pilihList.appendChild(li);
+    });
+    pilihKosong.style.display = dipilih.length ? "none" : "block";
+
+    var jenis = mode === "kotak" ? "Nasi Kotak Kantor" : "Nasi Bungkus";
+    var satuan = mode === "kotak" ? "pax" : "porsi";
+    var catatan = document.getElementById("catatan").value.trim();
+    var teks = jenis + " — " + pax + " " + satuan + "\n" +
+      "Tanggal: " + formatTanggal(tgl.value) + "\n" +
+      "Lauk: " + (dipilih.length ? dipilih.join(", ") : "(belum dipilih)") +
+      (catatan ? "\nCatatan: " + catatan : "");
+    ringkasan.textContent = teks;
+
+    var pesan = "DEMO contoh Rumah Makan Praja — ini contoh ringkasan pesanan dari mockup website:\n\n" + teks +
+      "\n\nSaya mau website seperti ini Rp99 ribu.";
+    btnKirim.href = "https://wa.me/" + WA_ARRA + "?text=" + encodeURIComponent(pesan);
+
+    stickyInfo.textContent = dipilih.length
+      ? jenis + " " + pax + " " + satuan + " · " + dipilih.length + " lauk dipilih"
+      : "Rumah Makan Praja — contoh mockup";
+  }
+  render();
+
+  // reveal fail-safe: only hide when JS + IntersectionObserver available
+  if("IntersectionObserver" in window){
+    document.documentElement.classList.add("js-anim");
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+    // safety: reveal everything after 2.5s no matter what
+    setTimeout(function(){
+      document.querySelectorAll(".reveal:not(.in)").forEach(function(el){ el.classList.add("in"); });
+    }, 2500);
+  }
+})();
+</script>
+</body>
+</html>
