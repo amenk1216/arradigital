@@ -108,15 +108,15 @@ footer .logo{color:#fff}
 <p class="lead">Tidak perlu sewa studio dan cari model sendiri. Pilih model favorit, tentukan tanggal open photoshoot, kirim atau titip pick up barangnya — hasil foto siap untuk katalog olshop kamu.</p>
 <div class="herocta"><a class="btn" href="#model">Lihat Katalog Model</a><a class="btn ghost" href="#booking">Cek Slot</a></div>
 <div class="stats">
-<div class="stat"><b>7</b><small>model pilihan</small></div>
+<div class="stat"><b>8</b><small>model pilihan</small></div>
 <div class="stat"><b>Open</b><small>photoshoot per tanggal</small></div>
 <div class="stat"><b>Pick Up</b><small>barang bisa dijemput*</small></div>
 </div>
 </div>
 <div class="collage">
-<figure><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Ilustrasi fashion editorial"><figcaption>Foto ilustrasi contoh</figcaption></figure>
-<figure><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Ilustrasi potret fashion"><figcaption>Foto ilustrasi contoh</figcaption></figure>
-<figure><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=80" alt="Ilustrasi gaya busana"><figcaption>Foto ilustrasi contoh</figcaption></figure>
+<figure><img src="assets-desi/adis.jpg" alt="Foto asli Adis dari Desi Potret, poster open photoshoot"><figcaption>Adis · Foto asli Desi Potret</figcaption></figure>
+<figure><img src="assets-desi/nadian.jpg" alt="Foto asli Nadian dari Desi Potret, poster open photoshoot"><figcaption>Nadian · Foto asli Desi Potret</figcaption></figure>
+<figure><img src="assets-desi/sarah.jpg" alt="Foto asli Sarah dari Desi Potret, indoor Rabu 30 Desember"><figcaption>Sarah · Indoor Rabu 30 Des · Foto asli</figcaption></figure>
 </div>
 </div>
 
@@ -127,7 +127,7 @@ footer .logo{color:#fff}
 <h2>Pilih model yang <em>paling cocok</em> dengan brand kamu</h2>
 <p class="sub">Klik kartu model untuk memilih, lalu lanjut booking slot di bawah. Jadwal open photoshoot tiap model diumumkan per tanggal — admin akan konfirmasi ketersediaan slot terbaru.</p>
 <div class="models" id="models"></div>
-<p class="note">*Foto pada kartu adalah ilustrasi contoh tampilan, bukan foto asli model Desi Potret. Portofolio asli model dikirim admin saat booking.</p>
+<p class="note">*Foto Adis, Nadian, dan Sarah adalah foto asli dari Desi Potret. Foto model lain masih ilustrasi contoh tampilan; portofolio aslinya dikirim admin saat booking.</p>
 </section>
 
 <section id="booking" class="reveal">
@@ -188,7 +188,7 @@ footer .logo{color:#fff}
 <details><summary>Bagaimana cara booking-nya?</summary><p>Pilih model, tanggal, dan jumlah baju di halaman ini, lalu klik kirim booking ke WhatsApp admin. Admin akan konfirmasi slot dan detail paketnya.</p></details>
 <details><summary>Barang saya bisa di-pick up?</summary><p>Bisa, ada layanan pick up barang untuk difoto. Jadwal dan areanya dikonfirmasi admin saat booking ya ka.</p></details>
 <details><summary>Harganya berapa?</summary><p>Promo outdoor foto baju pernah Rp90 ribu dari Rp100 ribu. Harga paket lain dan slot terbaru silakan tanya admin langsung agar tidak salah info.</p></details>
-<details><summary>Foto model di halaman ini asli?</summary><p>Foto di halaman contoh ini ilustrasi tampilan. Portofolio dan jadwal asli tiap model dikirim admin saat kamu booking.</p></details>
+<details><summary>Foto model di halaman ini asli?</summary><p>Foto Adis, Nadian, dan Sarah asli dari Desi Potret. Foto model lain masih ilustrasi contoh; portofolio dan jadwal asli tiap model dikirim admin saat kamu booking.</p></details>
 <details><summary>Bisa request model tertentu?</summary><p>Bisa, sebutkan model pilihanmu saat booking. Bila slotnya penuh, admin bantu carikan tanggal open photoshoot berikutnya.</p></details>
 </div>
 </section>
@@ -203,8 +203,9 @@ footer .logo{color:#fff}
 
 <script>
 var MODELS=[
-{n:"Adis",img:"https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=80"},
-{n:"Nadian",img:"https://images.unsplash.com/photo-1495385794356-15371f348c31?auto=format&fit=crop&w=700&q=80"},
+{n:"Adis",img:"assets-desi/adis.jpg",real:true,info:"Open Photoshoot"},
+{n:"Nadian",img:"assets-desi/nadian.jpg",real:true,info:"Open Photoshoot"},
+{n:"Sarah",img:"assets-desi/sarah.jpg",real:true,info:"Indoor · Rabu 30 Des"},
 {n:"Fadilah",img:"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80"},
 {n:"Tigris",img:"https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80"},
 {n:"Queni",img:"https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80"},
@@ -214,7 +215,7 @@ var MODELS=[
 var wrap=document.getElementById('models'),sel=document.getElementById('fModel');
 MODELS.forEach(function(m,i){
   var b=document.createElement('button');b.className='card'+(i===0?' sel':'');b.type='button';
-  b.innerHTML='<img loading="lazy" src="'+m.img+'" alt="Ilustrasi contoh model '+m.n+'"><div class="body"><h3>'+m.n+'</h3><span class="tag">Open Photoshoot</span><span class="tag">Foto ilustrasi contoh</span></div>';
+  b.innerHTML='<img loading="lazy" src="'+m.img+'" alt="'+(m.real?'Foto asli model '+m.n+' dari Desi Potret':'Ilustrasi contoh model '+m.n)+'"><div class="body"><h3>'+m.n+'</h3><span class="tag">'+(m.info||'Open Photoshoot')+'</span> <span class="tag">'+(m.real?'Foto asli Desi Potret':'Foto ilustrasi contoh')+'</span></div>';
   b.onclick=function(){sel.value=m.n;sync();document.getElementById('booking').scrollIntoView({behavior:'smooth'});};
   wrap.appendChild(b);
   var o=document.createElement('option');o.value=m.n;o.textContent=m.n;sel.appendChild(o);
